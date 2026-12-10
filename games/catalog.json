@@ -2,7 +2,7 @@
  "publisher": "dgl",
  "_comment": "DGL 게임 카탈로그 SSOT — 크로스 프로모(게임 안 '다른 게임' 목록)와 게임 포털 웹사이트가 **둘 다 이 파일 하나**를 읽는다. 게임에 목록을 하드코딩하면 새 게임이 나올 때마다 출시된 게임들을 다시 빌드해야 하고, 그 게임들은 이미 스토어에 나가 있어 못 고친다. 그래서 목록은 여기 두고 `core/tools/promo/sync.mjs` 가 각 게임 public/ 로 복사한다. 새 게임을 내면 여기에 한 줄 추가 + sync 한 번.",
  "_remoteNote": "★ 이 파일은 **원격으로도 서빙된다**(build-site.mjs 가 site/catalog.json 으로 복사). 게임은 켜질 때 catalogUrl 을 받아 캐시하고, version 이 번들보다 크면 그 목록을 쓴다 — 그래서 **이미 스토어에 나간 게임에도 새 게임이 뜬다**(재빌드·재제출 불필요). 받기 실패·오프라인이면 번들 목록으로 조용히 떨어진다. 새 게임을 추가하면 version 을 올리고 게임 포털을 다시 배포하면 끝.",
- "version": 32,
+ "version": 34,
  "catalogUrl": "https://qqq1212341.github.io/games/catalog.json",
  "_i18nNote": "★ 게임은 8로케일로 나간다([[dgl-i18n-standard]]). 이 목록만 한국어면 해외 유저에겐 읽을 수 없는 카드 3장이 뜬다. `i18n.<코드>` 가 있으면 그걸 쓰고 없으면 기본(한국어)으로 떨어진다 — 언어를 늘릴 땐 여기만 채우면 된다.",
  "brand": {
@@ -31,6 +31,9 @@
    },
    "vi": {
     "tagline": "Tycoon nhàn rỗi, thong thả gây dựng"
+   },
+   "tr": {
+    "tagline": "İşini rahatça büyüttüğün idle tycoon oyunları"
    }
   },
   "applePt": "128957953"
@@ -134,6 +137,19 @@
     "neighborUnknown": "Không có tiệm nào dùng mã này.",
     "neighborFormat": "Hãy kiểm tra lại mã 8 ký tự.",
     "beta": "Chơi thử trước"
+   },
+   "tr": {
+    "soon": "Hazırlanıyor",
+    "back": "Geri",
+    "get": "İndir",
+    "more": "Diğer oyunlar",
+    "genre": "Idle Tycoon",
+    "neighborMine": "Dükkân kodum",
+    "neighborEnter": "Komşu dükkânın kodunu gir",
+    "neighborAlready": "Bu dükkânın kodunu zaten girdin.",
+    "neighborUnknown": "Bu koda ait bir dükkân yok.",
+    "neighborFormat": "8 haneli kodu kontrol et.",
+    "beta": "Önce dene"
    }
   },
   "neighborMine": "내 가게 코드",
@@ -222,7 +238,8 @@
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.slimesimulator"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.slimesimulator",
+    "ios": "https://apps.apple.com/app/id6773779873"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/slimesimulator.png",
    "shot": "shots/slimesimulator.webp",
@@ -293,7 +310,8 @@
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.waxpputower"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.waxpputower",
+    "ios": "https://apps.apple.com/app/id6816299544"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/waxpputower.png",
    "shot": "shots/waxpputower.webp",
@@ -366,6 +384,14 @@
      "cameoName": "Junseo",
      "cameoRole": "Nhân viên quán net",
      "line": "Quán net sắp phá sản lên top 1 cả nước"
+    },
+    "tr": {
+     "title": "İnternet Kafe İşletme Oyunu",
+     "subtitle": "Idle Tycoon",
+     "hook": "Batmak üzere olan mahalle internet kafesini devral, ülke çapında bir işletmeye dönüştür.",
+     "cameoName": "Junseo",
+     "cameoRole": "İnternet kafede yarı zamanlı çalışan",
+     "line": "Batık kafeyi ülkenin 1 numarası yap"
     }
    },
    "links": {
@@ -447,10 +473,19 @@
      "cameoName": "Yeong-suk",
      "cameoRole": "Khách quen spa",
      "line": "Từ nhà tắm công cộng thành spa"
+    },
+    "tr": {
+     "title": "Kore Spa Tycoon",
+     "subtitle": "Idle Tycoon",
+     "hook": "Küçük mahalle hamamını Kore'nin en büyük spa parkına dönüştür.",
+     "cameoName": "Yeongsuk",
+     "cameoRole": "Spa müdavimi",
+     "line": "Hamam, koca bir spa parkı olana dek"
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.muinthief"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.muinthief",
+    "ios": "https://apps.apple.com/app/id6799410081"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/jjimjilbang.png",
    "shot": "shots/jjimjilbang.webp",
@@ -512,6 +547,12 @@
      "subtitle": "Sống một đời theo xác suất sinh thật",
      "hook": "Sinh ra ở một điểm ngẫu nhiên trên Trái Đất và sống mỗi năm một dòng. Đáp án bạn chọn ở mỗi ngã rẽ sẽ đổi đời bạn.",
      "line": "Đến nơi sinh ra cũng nhờ vận may"
+    },
+    "tr": {
+     "title": "Tek Bir Hayat",
+     "subtitle": "Gerçek doğum olasılıklarına dayalı hayat simülasyonu",
+     "hook": "Dünyada rastgele bir noktada doğ; hayatının her yılı bir satıra sığsın. Yol ayrımlarında seçtiğin cevap hayatını değiştirir.",
+     "line": "Doğacağın yer bile şansa kalmış"
     }
    },
    "links": {
@@ -559,11 +600,18 @@
      "subtitle": "Gather, craft, decorate",
      "hook": "Animal guests drop by every morning. Fill their requests, craft furniture and make the forest camp your own.",
      "line": "Help animal guests at a forest camp"
+    },
+    "tr": {
+     "title": "Chichi'nin Orman Kampı",
+     "subtitle": "Topla, üret, süsle",
+     "hook": "Her sabah hayvan misafirler uğrar. İsteklerini yerine getir, mobilya üret ve orman kampını süsle.",
+     "line": "Orman kampında hayvanlara yardım et"
     }
    },
    "links": {
     "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.chichicamp",
-    "web": "https://dumbgamelab.itch.io/chichi-camp"
+    "web": "https://dumbgamelab.itch.io/chichi-camp",
+    "ios": "https://apps.apple.com/app/id6828006422"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/chichicamp.png",
    "shot": "shots/chichicamp.webp",
@@ -637,10 +685,19 @@
      "cameoName": "Minseo",
      "cameoRole": "Chủ tiệm bánh",
      "line": "Nướng, xếp kệ, tạo bánh mới"
+    },
+    "tr": {
+     "title": "Ekmek Fırını Simülatörü: Idle Tycoon",
+     "subtitle": "Pişir, diz, fırını yönet",
+     "hook": "Fırında ekmek pişir, rafları doldur; hamur, iç ve üst malzemelerle yeni ekmekler yap.",
+     "cameoName": "Minseo",
+     "cameoRole": "Fırın sahibi",
+     "line": "Pişir, doldur, yeni ekmekler de yap"
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.dongnebakery"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.dongnebakery",
+    "ios": "https://apps.apple.com/app/id6823446041"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/dongnebakery.png",
    "shot": "shots/dongnebakery.webp",
@@ -681,10 +738,17 @@
      "title": "Trigger Trio",
      "subtitle": "Tembak 3v3, pilih 1 dari 3",
      "hook": "Pilih dari 66 augment lalu tembus 8 stage dengan satu nyawa. Bos raksasa menunggu."
+    },
+    "tr": {
+     "title": "Trigger Trio: Roguelike Nişancı Oyunu",
+     "subtitle": "3v3 atışma, 3 karttan 1 seç",
+     "hook": "66 güçlendirme arasından seç ve tek canla 8 aşamayı geç. Dev bosslar bekliyor.",
+     "line": "Tek canla güçlen, bossları yen"
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.chichibrawl"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.chichibrawl",
+    "ios": "https://apps.apple.com/app/id6831485386"
    },
    "iconUrl": "https://qqq1212341.github.io/games/icons/chichibrawl.png",
    "shot": "shots/chichibrawl.webp",
@@ -744,6 +808,12 @@
      "subtitle": "Nghe khách gọi, tự tay nướng",
      "hook": "Nghe khách gọi món rồi tự tay nướng bánh qua bảy bước, từ bột đến túi.",
      "line": "Nghe gọi món, tự nướng từ bột"
+    },
+    "tr": {
+     "title": "Chichi'nin Ekmek Yapımı",
+     "subtitle": "Müşterinin istediği ekmeği pişirdiğin oyun",
+     "hook": "Müşterinin siparişini dinle; hamurdan paketlemeye kadar ekmek yapımının yedi adımını da kendin tamamla.",
+     "line": "Siparişi dinle, ekmeği baştan pişir"
     }
    },
    "links": {
@@ -806,6 +876,12 @@
      "subtitle": "Mỗi xe ghé một thứ tự khác nhau",
      "hook": "Nhận lại trạm xăng đã đóng cửa bên quốc lộ và phát triển qua bảy giai đoạn. Mỗi loại xe ghé những thiết bị khác nhau.",
      "line": "Cứu lại trạm xăng quốc lộ đã đóng"
+    },
+    "tr": {
+     "title": "Benzinlik Simülatör Oyunu",
+     "subtitle": "Her aracın benzinlikte uğradığı yerlerin sırası farklı",
+     "hook": "Devlet yolu kenarında kapanmış benzinliği devral ve yedi aşamada büyüt. Her araç türü farklı ekipmanı kullanır.",
+     "line": "Devlet yolundaki kapalı benzinliği aç"
     }
    },
    "links": {
@@ -869,6 +945,12 @@
      "subtitle": "Ghép bánh, nhận đơn, sửa tiệm",
      "hook": "Ghép hai bánh giống nhau thành bánh to hơn. Làm đơn cho khách, sửa tiệm bánh cũ.",
      "line": "Ghép hai bánh thành bánh to hơn"
+    },
+    "tr": {
+     "title": "Chichi ile Ekmek Birleştir",
+     "subtitle": "Ekmekleri birleştir, sipariş al, dükkânı onar",
+     "hook": "Birbirinin aynı olan iki ekmeği birleştirip daha büyük bir ekmek yap. Müşteri siparişlerini karşılayarak eski mahalle fırınını yenile.",
+     "line": "İki ekmeği birleştir, büyüğü çıksın"
     }
    },
    "links": {
@@ -931,6 +1013,12 @@
      "subtitle": "Đọc lực càng, đưa thú bông về",
      "hook": "Càng gắp không phải đồ chơi cứ bấm là hạ xuống. Dây cáp đung đưa, mỗi bé thú bông nặng nhẹ khác nhau nên cách kẹp quyết định kết quả. Đọc thanh lực rồi đưa thú bông về.",
      "line": "Đọc lực càng, đưa thú bông về"
+    },
+    "tr": {
+     "title": "Room Claw: Peluş Kapma Oyunu",
+     "subtitle": "Güç göstergesini oku, peluşu kazan",
+     "hook": "Bu pençe basınca inen bir oyuncak değil. Kablo sallanır, her peluşun ağırlığı farklıdır; nasıl kavradığın sonucu belirler. Güç göstergesini oku ve peluşu eve götür.",
+     "line": "Güç göstergesini oku, peluşu eve götür"
     }
    },
    "links": {
@@ -986,6 +1074,12 @@
      "subtitle": "Thả, ghép thú và tự chiến đấu",
      "hook": "Game hợp nhất động vật: ghép thú để tiến hóa rồi tung cả đàn ra trận 3D",
      "line": "Ghép thú giống nhau, đàn quân tiến hóa"
+    },
+    "tr": {
+     "title": "Merge Stampede: Hayvan Birleştirme",
+     "subtitle": "Birleştir ve evrimleştir; savaş otomatik ilerler",
+     "hook": "Aynı hayvanları birleştirip evrimleştir, kapıyı açıp ordunu 3D savaş alanına sal; savaş otomatik ilerler.",
+     "line": "Aynı hayvanlar birleşince ordu evrilir"
     }
    },
    "links": {
@@ -1013,6 +1107,12 @@
      "subtitle": "Collect, steal, idle tycoon",
      "hook": "Collect weird creatures, earn cash, and sneak into other bases to steal theirs.",
      "line": "Collect weird creatures, raid bases"
+    },
+    "tr": {
+     "title": "Chichi'nin Brainrot Soygunu",
+     "subtitle": "Yaratık topla, başkasının üssünü soy",
+     "hook": "Garip yaratıklar satın alıp para kazan, nöbetçilere yakalanmadan başkalarının üssünden çal. Bir idle oyunu.",
+     "line": "Yaratık topla, rakibin üssünü soy"
     }
    },
    "links": {
@@ -1076,6 +1176,12 @@
      "subtitle": "Món trưa, hình phạt, thứ tự",
      "hook": "Nhập các mục rồi quay, Chichi sẽ cầm micro công bố kết quả. Từ món trưa, hình phạt đến xếp thứ tự, dùng ngay không cần đăng ký.",
      "line": "Món trưa, quay một phát là chốt"
+    },
+    "tr": {
+     "title": "Öğle Yemeği Çarkı: Chichi'nin Kararı",
+     "subtitle": "Öğle yemeği, ceza, sıra belirle",
+     "hook": "Seçeneklerini ekle ve çevir; Chichi mikrofonla sonucu duyurur. Öğle yemeğini, cezayı veya sırayı belirlemek için çarkı üye olmadan hemen kullan.",
+     "line": "Öğle yemeğini tek çevirişte seç"
     }
    },
    "links": {
@@ -1138,6 +1244,12 @@
      "subtitle": "Xếp bánh, phục vụ, mở tiệm",
      "hook": "Chạy, xếp bánh rồi bưng đi. Hàng dài thì thuê nhân viên, mở rộng tiệm.",
      "line": "Xếp bánh, chạy, tiệm ngày càng rộng"
+    },
+    "tr": {
+     "title": "Chichi ile Ekmek Taşı",
+     "subtitle": "Ekmek yığ, taşı, dükkânı büyüt",
+     "hook": "Joystickle koş, ekmekleri üst üste dizip taşı; kuyruk uzayınca eleman tut ve dükkânı genişlet.",
+     "line": "Ekmek yığ, koş, dükkân büyüsün"
     }
    },
    "links": {
