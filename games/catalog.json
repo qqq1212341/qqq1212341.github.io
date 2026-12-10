@@ -2,7 +2,7 @@
  "publisher": "dgl",
  "_comment": "DGL 게임 카탈로그 SSOT — 크로스 프로모(게임 안 '다른 게임' 목록)와 게임 포털 웹사이트가 **둘 다 이 파일 하나**를 읽는다. 게임에 목록을 하드코딩하면 새 게임이 나올 때마다 출시된 게임들을 다시 빌드해야 하고, 그 게임들은 이미 스토어에 나가 있어 못 고친다. 그래서 목록은 여기 두고 `core/tools/promo/sync.mjs` 가 각 게임 public/ 로 복사한다. 새 게임을 내면 여기에 한 줄 추가 + sync 한 번.",
  "_remoteNote": "★ 이 파일은 **원격으로도 서빙된다**(build-site.mjs 가 site/catalog.json 으로 복사). 게임은 켜질 때 catalogUrl 을 받아 캐시하고, version 이 번들보다 크면 그 목록을 쓴다 — 그래서 **이미 스토어에 나간 게임에도 새 게임이 뜬다**(재빌드·재제출 불필요). 받기 실패·오프라인이면 번들 목록으로 조용히 떨어진다. 새 게임을 추가하면 version 을 올리고 게임 포털을 다시 배포하면 끝.",
- "version": 34,
+ "version": 35,
  "catalogUrl": "https://qqq1212341.github.io/games/catalog.json",
  "_i18nNote": "★ 게임은 8로케일로 나간다([[dgl-i18n-standard]]). 이 목록만 한국어면 해외 유저에겐 읽을 수 없는 카드 3장이 뜬다. `i18n.<코드>` 가 있으면 그걸 쓰고 없으면 기본(한국어)으로 떨어진다 — 언어를 늘릴 땐 여기만 채우면 된다.",
  "brand": {
@@ -36,7 +36,32 @@
     "tagline": "İşini rahatça büyüttüğün idle tycoon oyunları"
    }
   },
-  "applePt": "128957953"
+  "applePt": "128957953",
+  "social": [
+   {
+    "id": "youtube",
+    "name": "YouTube",
+    "url": {
+     "ko": "https://www.youtube.com/@dgl.devlog",
+     "ja": "https://www.youtube.com/@dgl_devlog_jp",
+     "*": "https://www.youtube.com/@dgl_devlog_en"
+    }
+   },
+   {
+    "id": "instagram",
+    "name": "Instagram",
+    "url": {
+     "ko": "https://www.instagram.com/dgl.devlog/"
+    }
+   },
+   {
+    "id": "tiktok",
+    "name": "TikTok",
+    "url": {
+     "ko": "https://www.tiktok.com/@dgl.devlog"
+    }
+   }
+  ]
  },
  "_genreNote": "★ 타이쿤은 전부 부제가 '방치형 타이쿤'이다(사장님 2026-08-09). 시리즈로 읽혀야 다음 게임이 앞 게임 유저를 받는다 — 게임마다 장르 이름이 다르면 그냥 남남인 앱 3개다.",
  "ui": {
@@ -1317,6 +1342,75 @@
    "shot": "shots/chichibackpack.webp",
    "shotUrl": "https://qqq1212341.github.io/games/shots/chichibackpack.webp",
    "_beta": "출시 전 베타(core/docs/closed-beta/README.md) — links.beta = 테스터 풀 구글 그룹, betaIos = TestFlight 공개 링크. 스토어에 나가면 status 를 released 로, links 를 play/ios 로 바꾼다"
+  },
+  {
+   "slug": "fishing-aquarium",
+   "repo": "FishingAquarium",
+   "title": "낚시게임: 물고기 키우기",
+   "subtitle": "3마리 합치면 심해어로 진화",
+   "hook": "부두에서 줄을 내려 물고기를 낚고, 어항에서 키워요. 같은 물고기 3마리를 합치면 더 이상한 심해어가 돼요.",
+   "line": "어둠 속 눈 빛나는 물고기를 낚아요",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/fishing-aquarium.png",
+   "accent": "#1fa8e0",
+   "i18n": {
+    "en": {
+     "title": "Fishing Game: Aquarium",
+     "subtitle": "Merge 3 fish into a deep-sea fish",
+     "hook": "Drop your line from the pier to catch fish, then raise them in your aquarium. Merge 3 of the same fish and they turn into an even stranger deep-sea creature.",
+     "line": "Hook glowing-eyed fish in the dark"
+    },
+    "ja": {
+     "title": "水族館ゲーム：釣って育てる",
+     "subtitle": "3匹合体で深海魚に進化",
+     "hook": "桟橋から釣り糸を垂らして魚を釣り、水槽で育てます。同じ魚を3匹合体させると、さらに奇妙な深海魚になります。",
+     "line": "暗闇で目が光る魚を釣り上げよう"
+    },
+    "zh-Hans": {
+     "title": "钓鱼游戏：养鱼水族箱",
+     "subtitle": "合并3条鱼进化成深海鱼",
+     "hook": "在码头抛竿钓鱼，再放进水族箱里养。把3条相同的鱼合并，就会变成更古怪的深海鱼。",
+     "line": "钓起黑暗中眼睛发光的鱼"
+    },
+    "zh-Hant": {
+     "title": "釣魚遊戲：養魚水族箱",
+     "subtitle": "合併3條魚進化成深海魚",
+     "hook": "在碼頭拋竿釣魚，再放進魚缸裡養。把3條相同的魚合併，就會變成更奇特的深海魚。",
+     "line": "釣起黑暗中眼睛發光的魚"
+    },
+    "id": {
+     "title": "Mancing Ikan: Akuarium",
+     "subtitle": "Gabungkan 3 ikan jadi ikan laut dalam",
+     "hook": "Turunkan kail dari dermaga untuk memancing ikan, lalu pelihara di akuarium. Gabungkan 3 ikan yang sama untuk menciptakan ikan laut dalam yang lebih aneh.",
+     "line": "Pancing ikan yang matanya menyala di kegelapan"
+    },
+    "th": {
+     "title": "เกมตกปลา: เลี้ยงปลาตู้",
+     "subtitle": "รวม 3 ตัวเป็นปลาทะเลลึก",
+     "hook": "หย่อนเบ็ดตกปลาที่ท่าเรือ แล้วเลี้ยงไว้ในตู้ปลา รวมปลาชนิดเดียวกัน 3 ตัวจะกลายเป็นปลาทะเลลึกสุดแปลก",
+     "line": "ตกปลาตาเรืองแสงในความมืด"
+    },
+    "vi": {
+     "title": "Game Câu Cá: Nuôi Cá",
+     "subtitle": "Ghép 3 thành cá biển sâu",
+     "hook": "Thả dây câu từ bến tàu để câu cá, rồi nuôi trong bể cá. Ghép 3 con cá giống nhau sẽ thành loài cá biển sâu kỳ lạ hơn.",
+     "line": "Câu những con cá có mắt phát sáng trong bóng tối"
+    },
+    "tr": {
+     "title": "Akvaryum Oyunu: Balık Tut",
+     "subtitle": "3 balık birleşince derin deniz balığı olur",
+     "hook": "İskeleden oltanı sarkıtıp balık tut, sonra akvaryumunda büyüt. Aynı 3 balığı birleştirirsen daha tuhaf bir derin deniz balığına dönüşür.",
+     "line": "Karanlıkta gözleri parlayan balıkları yakala"
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6844895369",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.fishingaquarium"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/fishing-aquarium.png",
+   "shot": "shots/fishing-aquarium.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/fishing-aquarium.webp"
   }
  ],
  "_xpromoNote": "★ 크로스 프로모 귀속·하우스 광고·카메오·이웃 가게 코드(엔진 core/xpromo). brand.applePt = App Store 캠페인 링크 제공자 토큰. games[].code = 이웃 가게 코드 앞 2글자(가게마다 유일). games[].shot = 하우스 광고 실플레이 그림(번들) · shotUrl = 원격. cameoName/cameoRole = 다른 게임 정산에 들르는 그 게임 주민.",
