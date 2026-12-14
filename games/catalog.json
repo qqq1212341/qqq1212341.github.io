@@ -2,7 +2,7 @@
  "publisher": "dgl",
  "_comment": "DGL 게임 카탈로그 SSOT — 크로스 프로모(게임 안 '다른 게임' 목록)와 게임 포털 웹사이트가 **둘 다 이 파일 하나**를 읽는다. 게임에 목록을 하드코딩하면 새 게임이 나올 때마다 출시된 게임들을 다시 빌드해야 하고, 그 게임들은 이미 스토어에 나가 있어 못 고친다. 그래서 목록은 여기 두고 `core/tools/promo/sync.mjs` 가 각 게임 public/ 로 복사한다. 새 게임을 내면 여기에 한 줄 추가 + sync 한 번.",
  "_remoteNote": "★ 이 파일은 **원격으로도 서빙된다**(build-site.mjs 가 site/catalog.json 으로 복사). 게임은 켜질 때 catalogUrl 을 받아 캐시하고, version 이 번들보다 크면 그 목록을 쓴다 — 그래서 **이미 스토어에 나간 게임에도 새 게임이 뜬다**(재빌드·재제출 불필요). 받기 실패·오프라인이면 번들 목록으로 조용히 떨어진다. 새 게임을 추가하면 version 을 올리고 게임 포털을 다시 배포하면 끝.",
- "version": 35,
+ "version": 36,
  "catalogUrl": "https://qqq1212341.github.io/games/catalog.json",
  "_i18nNote": "★ 게임은 8로케일로 나간다([[dgl-i18n-standard]]). 이 목록만 한국어면 해외 유저에겐 읽을 수 없는 카드 3장이 뜬다. `i18n.<코드>` 가 있으면 그걸 쓰고 없으면 기본(한국어)으로 떨어진다 — 언어를 늘릴 땐 여기만 채우면 된다.",
  "brand": {
@@ -1411,6 +1411,65 @@
    "iconUrl": "https://qqq1212341.github.io/games/icons/fishing-aquarium.png",
    "shot": "shots/fishing-aquarium.webp",
    "shotUrl": "https://qqq1212341.github.io/games/shots/fishing-aquarium.webp"
+  },
+  {
+   "slug": "mahjong",
+   "repo": "Mahjong16",
+   "title": "마작 대만 16장 - 할머니네 오프라인",
+   "subtitle": "할머니·외삼촌·사촌 언니와 한 판",
+   "hook": "마작 한 판 어때요? 할머니·외삼촌·사촌 언니와 치는 대만 16장, 인터넷 없이 혼자서.",
+   "line": "할머니 집 거실에서 대만 마작 한 판",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/mahjong.png",
+   "accent": "#2e8b57",
+   "i18n": {
+    "en": {
+     "title": "Mahjong Taiwan 16 Tile Offline",
+     "subtitle": "Mahjong with Grandma & Family",
+     "hook": "Mahjong with Grandma, Uncle & Cousin. 16-tile Taiwan rules, solo and offline."
+    },
+    "ja": {
+     "title": "麻雀 台湾16枚 - おばあちゃん家オフライン",
+     "subtitle": "おばあちゃん一家と囲む麻雀卓",
+     "hook": "麻雀を一局いかがですか？おばあちゃん・おじさん・いとこのお姉ちゃんと打つ台湾16枚、ネットなしでひとりでも。"
+    },
+    "zh-Hant": {
+     "title": "麻將 單機 台灣16張－阿嬤家",
+     "subtitle": "Mahjong 免網路 大字 三缺一",
+     "hook": "麻將來一局嗎？和阿嬤、舅舅、表姊打台灣16張，不用網路，自己也能開打。"
+    },
+    "zh-Hans": {
+     "title": "麻将单机版 台湾16张 阿嬷家",
+     "subtitle": "和奶奶、舅舅、堂姐来一局",
+     "hook": "麻将，来一局如何？和奶奶、舅舅、表姐一起打台湾16张，无需联网独自畅玩。"
+    },
+    "id": {
+     "title": "Mahjong Taiwan 16 Ubin Offline",
+     "subtitle": "Satu ronde bareng nenek, paman, dan kakak sepupu",
+     "hook": "Mahjong yuk? 16 ubin Taiwan bareng Nenek, Paman & Sepupu, solo offline."
+    },
+    "th": {
+     "title": "Mahjong ไต้หวัน 16 ใบ ออฟไลน์",
+     "subtitle": "เล่นสักตากับคุณยาย คุณน้า และลูกพี่ลูกน้อง",
+     "hook": "Mahjong ไต้หวัน 16 ใบ สักตาไหม เล่นคนเดียวออฟไลน์กับคุณยาย น้า และพี่สาว"
+    },
+    "vi": {
+     "title": "Mạt Chược Đài Loan 16 Quân",
+     "subtitle": "Làm một ván cùng bà, cậu và chị họ",
+     "hook": "Mạt chược nhé? Đài Loan 16 quân cùng bà, cậu, chị họ, một mình offline."
+    },
+    "tr": {
+     "title": "Mahjong Tayvan 16 Taş Offline",
+     "subtitle": "Büyükanne, dayı ve kuzenle bir el oyna",
+     "hook": "Mahjong'a ne dersin? Anneanne, dayı, kuzenle Tayvan 16 taş, internetsiz."
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6845763732"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/mahjong.png",
+   "_note": "2026-12-14 iOS lookup 실측(Play 는 아직 404)으로 추가(크로스 프로모 목록 갱신 회차). 문구는 Play·iOS listing 그대로"
   }
  ],
  "_xpromoNote": "★ 크로스 프로모 귀속·하우스 광고·카메오·이웃 가게 코드(엔진 core/xpromo). brand.applePt = App Store 캠페인 링크 제공자 토큰. games[].code = 이웃 가게 코드 앞 2글자(가게마다 유일). games[].shot = 하우스 광고 실플레이 그림(번들) · shotUrl = 원격. cameoName/cameoRole = 다른 게임 정산에 들르는 그 게임 주민.",
