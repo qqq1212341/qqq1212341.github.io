@@ -2,7 +2,7 @@
  "publisher": "dgl",
  "_comment": "DGL 게임 카탈로그 SSOT — 크로스 프로모(게임 안 '다른 게임' 목록)와 게임 포털 웹사이트가 **둘 다 이 파일 하나**를 읽는다. 게임에 목록을 하드코딩하면 새 게임이 나올 때마다 출시된 게임들을 다시 빌드해야 하고, 그 게임들은 이미 스토어에 나가 있어 못 고친다. 그래서 목록은 여기 두고 `core/tools/promo/sync.mjs` 가 각 게임 public/ 로 복사한다. 새 게임을 내면 여기에 한 줄 추가 + sync 한 번.",
  "_remoteNote": "★ 이 파일은 **원격으로도 서빙된다**(build-site.mjs 가 site/catalog.json 으로 복사). 게임은 켜질 때 catalogUrl 을 받아 캐시하고, version 이 번들보다 크면 그 목록을 쓴다 — 그래서 **이미 스토어에 나간 게임에도 새 게임이 뜬다**(재빌드·재제출 불필요). 받기 실패·오프라인이면 번들 목록으로 조용히 떨어진다. 새 게임을 추가하면 version 을 올리고 게임 포털을 다시 배포하면 끝.",
- "version": 41,
+ "version": 42,
  "catalogUrl": "https://qqq1212341.github.io/games/catalog.json",
  "_i18nNote": "★ 게임은 8로케일로 나간다([[dgl-i18n-standard]]). 이 목록만 한국어면 해외 유저에겐 읽을 수 없는 카드 3장이 뜬다. `i18n.<코드>` 가 있으면 그걸 쓰고 없으면 기본(한국어)으로 떨어진다 — 언어를 늘릴 땐 여기만 채우면 된다.",
  "brand": {
@@ -429,6 +429,66 @@
    "code": "SL",
    "cameoName": "미나",
    "cameoRole": "슬라임 문방구 꼬마"
+  },
+  {
+   "slug": "escape-room",
+   "repo": "EscapeRoom",
+   "title": "방탈출 게임: 야시장 퍼즐",
+   "subtitle": "단서를 찾아 자물쇠를 푸는 방탈출",
+   "hook": "영수증에 적힌 숫자로 자물쇠를 풀고 잠긴 방을 하나씩 탈출해요.",
+   "line": "영수증 숫자로 여는 야시장 밀실",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/escape-room.png",
+   "accent": "#c98a3a",
+   "i18n": {
+    "en": {
+     "title": "Escape Room Game: Night Market",
+     "subtitle": "Find clues. Crack the locks.",
+     "hook": "Use the numbers on receipts to unlock padlocks and escape each room one by one."
+    },
+    "ja": {
+     "title": "脱出ゲーム：夜市の密室",
+     "subtitle": "手がかりを探して錠を開けろ",
+     "hook": "レシートに隠された数字で錠前を開き、閉ざされた部屋から脱出しよう。"
+    },
+    "zh-Hant": {
+     "title": "逃脫遊戲：夜市密室",
+     "subtitle": "蒐集線索，解開謎題",
+     "hook": "輸入收據上的數字開鎖，一步步逃出密室。"
+    },
+    "zh-Hans": {
+     "title": "密室逃脱：深夜夜市",
+     "subtitle": "寻找线索，解开谜锁",
+     "hook": "用收据上的数字打开密码锁，一步步逃出密室。"
+    },
+    "id": {
+     "title": "Escape Room: Game Teka Teki",
+     "subtitle": "Temukan petunjuk, buka gembok",
+     "hook": "Gunakan angka di struk untuk membuka gembok dan kabur dari setiap ruangan."
+    },
+    "th": {
+     "title": "เกมหนีออกจากห้อง: ตลาดกลางคืน",
+     "subtitle": "ค้นหาเบาะแสและปลดล็อกกุญแจ",
+     "hook": "ใช้ตัวเลขบนใบเสร็จเพื่อปลดล็อกและหนีออกจากห้องทีละห้อง"
+    },
+    "vi": {
+     "title": "Game giải đố: Escape Room",
+     "subtitle": "Tìm manh mối, mở khóa thoát khỏi phòng",
+     "hook": "Dùng con số trên biên lai để mở khóa và thoát khỏi những căn phòng bí ẩn."
+    },
+    "tr": {
+     "title": "Escape Room: Gece Pazarı",
+     "subtitle": "İpuçlarını bul, kilitleri aç",
+     "hook": "Fişlerdeki sayılarla kilitleri çöz, odalardan tek tek kaç."
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6846318652",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.escaperoom"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/escape-room.png",
+   "_note": "2027-01-01 유입 — 양 스토어 라이브인데 목록에 빠져 있었다"
   },
   {
    "slug": "dongnebakery",
