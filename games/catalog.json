@@ -2,7 +2,7 @@
  "publisher": "dgl",
  "_comment": "DGL 게임 카탈로그 SSOT — 크로스 프로모(게임 안 '다른 게임' 목록)와 게임 포털 웹사이트가 **둘 다 이 파일 하나**를 읽는다. 게임에 목록을 하드코딩하면 새 게임이 나올 때마다 출시된 게임들을 다시 빌드해야 하고, 그 게임들은 이미 스토어에 나가 있어 못 고친다. 그래서 목록은 여기 두고 `core/tools/promo/sync.mjs` 가 각 게임 public/ 로 복사한다. 새 게임을 내면 여기에 한 줄 추가 + sync 한 번.",
  "_remoteNote": "★ 이 파일은 **원격으로도 서빙된다**(build-site.mjs 가 site/catalog.json 으로 복사). 게임은 켜질 때 catalogUrl 을 받아 캐시하고, version 이 번들보다 크면 그 목록을 쓴다 — 그래서 **이미 스토어에 나간 게임에도 새 게임이 뜬다**(재빌드·재제출 불필요). 받기 실패·오프라인이면 번들 목록으로 조용히 떨어진다. 새 게임을 추가하면 version 을 올리고 게임 포털을 다시 배포하면 끝.",
- "version": 40,
+ "version": 41,
  "catalogUrl": "https://qqq1212341.github.io/games/catalog.json",
  "_i18nNote": "★ 게임은 8로케일로 나간다([[dgl-i18n-standard]]). 이 목록만 한국어면 해외 유저에겐 읽을 수 없는 카드 3장이 뜬다. `i18n.<코드>` 가 있으면 그걸 쓰고 없으면 기본(한국어)으로 떨어진다 — 언어를 늘릴 땐 여기만 채우면 된다.",
  "brand": {
@@ -186,252 +186,6 @@
  },
  "games": [
   {
-   "slug": "slimesimulator",
-   "repo": "SquishBloom",
-   "title": "슬라임 시뮬레이터: 액괴 말랑이 ASMR",
-   "subtitle": "만지고 만드는 슬라임 ASMR",
-   "hook": "누르고 늘리고 비틀면 슬라임 속 별과 하트가 손끝을 따라 움직여요. 색과 재료를 골라 나만의 슬라임도 만들어요.",
-   "line": "누르고 늘리면 반짝이가 따라오는 슬라임",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/slimesimulator.png",
-   "accent": "#f08ab4",
-   "i18n": {
-    "en": {
-     "title": "Slime Making Simulator: ASMR",
-     "subtitle": "Squishy Slime ASMR",
-     "hook": "Press, stretch and swirl the slime, and the stars and hearts inside move with your fingers. Pick colors and mix-ins to make your own.",
-     "cameoName": "Mina",
-     "cameoRole": "Slime stationery-shop kid",
-     "line": "Stretch slime, sparkles follow along"
-    },
-    "ja": {
-     "title": "スライム作り：ASMR スクイーズ シミュレーター",
-     "subtitle": "スライムASMR",
-     "hook": "押して、伸ばして、ひねると、中の星とハートも指先に合わせて動きます。色や材料を選んで、自分だけのスライムも作れます。",
-     "cameoName": "ミナ",
-     "cameoRole": "スライムの文具店の子",
-     "line": "伸ばすとキラキラがついてくる"
-    },
-    "zh-Hans": {
-     "title": "史莱姆游戏：治愈 ASMR 捏捏乐模拟器",
-     "subtitle": "史莱姆 ASMR 捏捏乐",
-     "hook": "按压、拉长、扭转，史莱姆里的星星和爱心会跟着指尖一起动。还能挑颜色和配料，做出自己的史莱姆。",
-     "cameoName": "米娜",
-     "cameoRole": "史莱姆文具店的小朋友",
-     "line": "捏拉史莱姆，亮晶晶跟着走"
-    },
-    "zh-Hant": {
-     "title": "史萊姆遊戲：療癒 ASMR 捏捏樂模擬器",
-     "subtitle": "史萊姆 ASMR 捏捏樂",
-     "hook": "按壓、拉長、扭轉，史萊姆裡的星星和愛心會跟著指尖一起動。還能挑顏色和配料，做出自己的史萊姆。",
-     "cameoName": "米娜",
-     "cameoRole": "史萊姆文具店的小朋友",
-     "line": "捏拉史萊姆，亮晶晶跟著走"
-    },
-    "id": {
-     "title": "Slime Simulator: Bikin Slime",
-     "subtitle": "Slime ASMR Squishy",
-     "hook": "Tekan, tarik, dan putar slime, lalu bintang dan hati di dalamnya ikut bergerak mengikuti jarimu. Pilih warna dan bahan untuk bikin slime sendiri.",
-     "cameoName": "Mina",
-     "cameoRole": "Anak toko alat tulis slime",
-     "line": "Tarik slime, kilaunya ikut bergerak"
-    },
-    "th": {
-     "title": "เกมสไลม์: ทำสไลม์ ASMR",
-     "subtitle": "สไลม์ ASMR นุ่มนิ่ม",
-     "hook": "กด ดึง บิดสไลม์ แล้วดาวกับหัวใจข้างในจะขยับตามปลายนิ้ว เลือกสีและส่วนผสมเพื่อทำสไลม์ของตัวเองได้ด้วย",
-     "cameoName": "มีนา",
-     "cameoRole": "เด็กร้านเครื่องเขียนสไลม์",
-     "line": "ดึงสไลม์ แล้วประกายก็ตามมา"
-    },
-    "vi": {
-     "title": "Game Slime: Làm Slime ASMR",
-     "subtitle": "Slime ASMR mềm mịn",
-     "hook": "Bóp, kéo, vặn slime, sao và trái tim bên trong sẽ cử động theo đầu ngón tay. Chọn màu và nguyên liệu để tự làm slime của riêng bạn.",
-     "cameoName": "Mina",
-     "cameoRole": "Bé ở tiệm văn phòng phẩm slime",
-     "line": "Kéo slime, ánh lấp lánh đi theo"
-    },
-    "tr": {
-     "title": "Slime Oyunu: Slime Yapma ASMR",
-     "subtitle": "Squishy Slime ASMR",
-     "hook": "Bas, uzat, bük; içindeki yıldızlar ve kalpler parmak ucunla birlikte hareket eder. Renk ve malzeme seçerek kendi slime karışımını yap.",
-     "cameoName": "Mina",
-     "cameoRole": "Slime kırtasiyesinin çocuğu",
-     "line": "Slime'ı uzat, parıltı peşinden gelir"
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.slimesimulator",
-    "ios": "https://apps.apple.com/app/id6773779873"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/slimesimulator.png",
-   "shot": "shots/slimesimulator.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/slimesimulator.webp",
-   "code": "SL",
-   "cameoName": "미나",
-   "cameoRole": "슬라임 문방구 꼬마"
-  },
-  {
-   "slug": "waxpputower",
-   "repo": "WaxPpuTower",
-   "title": "왁뿌타워",
-   "subtitle": "점프 말랑이 키보드 ASMR",
-   "hook": "밟을 때마다 말랑말랑한 힐링 ASMR 게임! 슬리퍼 오리와 5가지 테마 맵을 오르는 점프 게임",
-   "line": "밟을 때마다 말랑한 점프 ASMR",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/waxpputower.png",
-   "accent": "#ecce8b",
-   "i18n": {
-    "en": {
-     "title": "Wakppu Tower",
-     "subtitle": "Keyboard ASMR",
-     "hook": "Cozy ASMR jump game! Climb 5 squishy theme worlds with Slipper Duck",
-     "line": "Squishy jump ASMR with every step"
-    },
-    "ja": {
-     "title": "ワクプタワー",
-     "subtitle": "キーボードASMR ジャンプ",
-     "hook": "踏むたびにもちもち、癒しのASMRゲーム！スリッパダックと5つのテーママップを登るジャンプゲーム",
-     "line": "踏むたびにもちもちASMR"
-    },
-    "zh-Hans": {
-     "title": "瓦普塔",
-     "subtitle": "键盘 ASMR 跳跳捏捏乐",
-     "hook": "踩软软台阶往上爬的治愈ASMR跳跃游戏，和拖鞋鸭一起闯5张主题地图",
-     "line": "每踩一步，软萌ASMR跳跃"
-    },
-    "zh-Hant": {
-     "title": "瓦普塔",
-     "subtitle": "鍵盤 ASMR 跳跳捏捏樂",
-     "hook": "踩踏軟軟台階往上爬的療癒ASMR跳躍遊戲，和拖鞋鴨一起闖5張主題地圖",
-     "line": "每踩一步，軟萌ASMR跳躍"
-    },
-    "id": {
-     "title": "Wakppu Tower",
-     "subtitle": "Keyboard ASMR",
-     "hook": "Game lompat ASMR santai! Injak pijakan empuk bareng Bebek Sandal di 5 peta tema",
-     "line": "Lompat ASMR, tiap injakan empuk"
-    },
-    "th": {
-     "title": "วัคปูทาวเวอร์",
-     "subtitle": "Keyboard ASMR",
-     "hook": "เกมกระโดด ASMR สุดชิล เหยียบพื้นนุ่มไปกับเป็ดใส่รองเท้าแตะ ใน 5 แผนที่ธีม",
-     "line": "กระโดด ASMR นุ่มนิ่มทุกก้าว"
-    },
-    "vi": {
-     "title": "Wakppu Tower",
-     "subtitle": "Keyboard ASMR",
-     "hook": "Game nhảy leo tháp ASMR thư giãn! Giẫm bậc mềm cùng Vịt Dép ở 5 bản đồ chủ đề",
-     "line": "Nhảy ASMR, mỗi bước giẫm đều êm"
-    },
-    "tr": {
-     "title": "Wakppu Tower",
-     "subtitle": "Squishy ASMR",
-     "hook": "Bastıkça yumuşacık, rahatlatıcı bir ASMR oyunu! Terlikli Ördek'le 5 temalı haritayı tırman",
-     "line": "Her adımda yumuşacık ASMR zıplaması"
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.waxpputower",
-    "ios": "https://apps.apple.com/app/id6816299544"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/waxpputower.png",
-   "shot": "shots/waxpputower.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/waxpputower.webp"
-  },
-  {
-   "slug": "pcbangalba",
-   "repo": "PCAlbaSimulator",
-   "title": "PC방 키우기",
-   "subtitle": "방치형 타이쿤",
-   "hook": "망해가는 동네 PC방을 물려받아 골목에서 전국구로",
-   "line": "망한 동네 PC방을 전국 1등으로",
-   "genre": "tycoon",
-   "status": "released",
-   "icon": "icons/pcbangalba.png",
-   "accent": "#3aa0ff",
-   "i18n": {
-    "en": {
-     "title": "PC Cafe Tycoon",
-     "subtitle": "Idle Tycoon",
-     "hook": "Take over a dying internet cafe and grow it nationwide",
-     "cameoName": "Junseo",
-     "cameoRole": "PC cafe part-timer",
-     "line": "Dying PC cafe to No. 1 nationwide"
-    },
-    "ja": {
-     "title": "ネットカフェ育成",
-     "subtitle": "放置タイクーン",
-     "hook": "潰れかけの町のネットカフェを継いで全国区へ",
-     "cameoName": "ジュンソ",
-     "cameoRole": "ネットカフェのバイト",
-     "line": "寂れたネットカフェを全国1位に"
-    },
-    "zh-Hans": {
-     "title": "网吧养成记",
-     "subtitle": "放置经营",
-     "hook": "接手濒临倒闭的社区网吧，一路开到全国",
-     "cameoName": "俊瑞",
-     "cameoRole": "网吧兼职",
-     "line": "倒闭网吧逆袭全国第1"
-    },
-    "zh-Hant": {
-     "title": "網咖養成記",
-     "subtitle": "放置經營",
-     "hook": "接手瀕臨倒閉的社區網咖，一路開到全國",
-     "cameoName": "俊瑞",
-     "cameoRole": "網咖兼職",
-     "line": "倒閉網咖逆襲全國第1"
-    },
-    "id": {
-     "title": "Bangun Warnet",
-     "subtitle": "Tycoon Idle",
-     "hook": "Warisi warnet yang hampir bangkrut, besarkan sampai seluruh negeri",
-     "cameoName": "Junseo",
-     "cameoRole": "Pegawai warnet",
-     "line": "Warnet bangkrut jadi nomor 1 nasional"
-    },
-    "th": {
-     "title": "เปิดร้านเน็ต",
-     "subtitle": "เกมไอเดิล",
-     "hook": "รับช่วงร้านเน็ตเล็ก ๆ ที่กำลังจะเจ๊ง แล้วขยายให้ทั่วประเทศ",
-     "cameoName": "จุนซอ",
-     "cameoRole": "พนักงานร้านเน็ต",
-     "line": "ร้านเน็ตเจ๊ง สู่ที่ 1 ในประเทศ"
-    },
-    "vi": {
-     "title": "Nuôi Quán Net",
-     "subtitle": "Tycoon Nhàn Rỗi",
-     "hook": "Tiếp quản quán net sắp phá sản và mở rộng ra cả nước",
-     "cameoName": "Junseo",
-     "cameoRole": "Nhân viên quán net",
-     "line": "Quán net sắp phá sản lên top 1 cả nước"
-    },
-    "tr": {
-     "title": "İnternet Kafe İşletme Oyunu",
-     "subtitle": "Idle Tycoon",
-     "hook": "Batmak üzere olan mahalle internet kafesini devral, ülke çapında bir işletmeye dönüştür.",
-     "cameoName": "Junseo",
-     "cameoRole": "İnternet kafede yarı zamanlı çalışan",
-     "line": "Batık kafeyi ülkenin 1 numarası yap"
-    }
-   },
-   "links": {
-    "ios": "https://apps.apple.com/app/id6779939467",
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.pcbangalba",
-    "web": "https://dumbgamelab.com/play/pcbang-alba-sim/"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/pcbangalba.png",
-   "shot": "shots/pcbangalba.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/pcbangalba.webp",
-   "code": "PC",
-   "cameoName": "준서",
-   "cameoRole": "PC방 알바"
-  },
-  {
    "slug": "jjimjilbang",
    "repo": "JjimjilbangTycoon",
    "title": "찜질방 키우기",
@@ -520,129 +274,161 @@
    "cameoRole": "찜질방 단골"
   },
   {
-   "slug": "onelife",
-   "repo": "OneLife",
-   "title": "한 번뿐인 인생",
-   "subtitle": "실제 출생 확률로 사는 인생 시뮬레이션",
-   "hook": "지구 위 무작위 한 점에 태어나 한 해에 한 줄씩 살아요. 갈림길에서 고른 답이 내 삶을 바꿔요.",
-   "line": "어디서 태어날지부터 운에 맡기는 인생",
+   "slug": "waxpputower",
+   "repo": "WaxPpuTower",
+   "title": "왁뿌타워",
+   "subtitle": "점프 말랑이 키보드 ASMR",
+   "hook": "밟을 때마다 말랑말랑한 힐링 ASMR 게임! 슬리퍼 오리와 5가지 테마 맵을 오르는 점프 게임",
+   "line": "밟을 때마다 말랑한 점프 ASMR",
    "genre": "others",
    "status": "released",
-   "icon": "icons/onelife.png",
-   "accent": "#e0884a",
+   "icon": "icons/waxpputower.png",
+   "accent": "#ecce8b",
    "i18n": {
     "en": {
-     "title": "One Life",
-     "subtitle": "Live one life by real birth odds",
-     "hook": "Get born on a random dot on Earth and live one line a year. The answer you pick at each crossroad changes your life.",
-     "line": "Even where you're born is luck"
+     "title": "Wakppu Tower",
+     "subtitle": "Keyboard ASMR",
+     "hook": "Cozy ASMR jump game! Climb 5 squishy theme worlds with Slipper Duck",
+     "line": "Squishy jump ASMR with every step"
     },
     "ja": {
-     "title": "一度きりの人生",
-     "subtitle": "実際の出生確率で生きる人生シミュレーション",
-     "hook": "地球上のランダムな一点に生まれて、一年に一行ずつ生きていきます。分かれ道で選んだ答えが人生を変えます。",
-     "line": "生まれる場所から運任せの人生"
+     "title": "ワクプタワー",
+     "subtitle": "キーボードASMR ジャンプ",
+     "hook": "踏むたびにもちもち、癒しのASMRゲーム！スリッパダックと5つのテーママップを登るジャンプゲーム",
+     "line": "踏むたびにもちもちASMR"
     },
     "zh-Hans": {
-     "title": "仅此一次的人生",
-     "subtitle": "按真实出生概率度过一生的人生模拟",
-     "hook": "出生在地球上随机的一点，一年一行地走完一生。岔路口选的答案会改变你的人生。",
-     "line": "连出生地都靠运气的人生"
+     "title": "瓦普塔",
+     "subtitle": "键盘 ASMR 跳跳捏捏乐",
+     "hook": "踩软软台阶往上爬的治愈ASMR跳跃游戏，和拖鞋鸭一起闯5张主题地图",
+     "line": "每踩一步，软萌ASMR跳跃"
     },
     "zh-Hant": {
-     "title": "僅此一次的人生",
-     "subtitle": "依真實出生機率度過一生的人生模擬",
-     "hook": "出生在地球上隨機的一點，一年一行地走完一生。岔路口選的答案會改變你的人生。",
-     "line": "連出生地都靠運氣的人生"
+     "title": "瓦普塔",
+     "subtitle": "鍵盤 ASMR 跳跳捏捏樂",
+     "hook": "踩踏軟軟台階往上爬的療癒ASMR跳躍遊戲，和拖鞋鴨一起闖5張主題地圖",
+     "line": "每踩一步，軟萌ASMR跳躍"
     },
     "id": {
-     "title": "Hanya Satu Kehidupan",
-     "subtitle": "Jalani satu hidup dengan peluang lahir nyata",
-     "hook": "Lahir di satu titik acak di Bumi dan jalani hidup satu baris per tahun. Jawaban yang kamu pilih di tiap persimpangan mengubah hidupmu.",
-     "line": "Bahkan tempat lahir pun diundi"
+     "title": "Wakppu Tower",
+     "subtitle": "Keyboard ASMR",
+     "hook": "Game lompat ASMR santai! Injak pijakan empuk bareng Bebek Sandal di 5 peta tema",
+     "line": "Lompat ASMR, tiap injakan empuk"
     },
     "th": {
-     "title": "ชีวิตเดียวเท่านั้น",
-     "subtitle": "ใช้ชีวิตหนึ่งชาติตามโอกาสเกิดจริง",
-     "hook": "เกิดที่จุดสุ่มบนโลกแล้วใช้ชีวิตปีละหนึ่งบรรทัด คำตอบที่เลือกตรงทางแยกเปลี่ยนชีวิตของคุณ",
-     "line": "แม้แต่ที่เกิดก็ต้องลุ้นดวง"
+     "title": "วัคปูทาวเวอร์",
+     "subtitle": "Keyboard ASMR",
+     "hook": "เกมกระโดด ASMR สุดชิล เหยียบพื้นนุ่มไปกับเป็ดใส่รองเท้าแตะ ใน 5 แผนที่ธีม",
+     "line": "กระโดด ASMR นุ่มนิ่มทุกก้าว"
     },
     "vi": {
-     "title": "Chỉ Một Lần Sống",
-     "subtitle": "Sống một đời theo xác suất sinh thật",
-     "hook": "Sinh ra ở một điểm ngẫu nhiên trên Trái Đất và sống mỗi năm một dòng. Đáp án bạn chọn ở mỗi ngã rẽ sẽ đổi đời bạn.",
-     "line": "Đến nơi sinh ra cũng nhờ vận may"
+     "title": "Wakppu Tower",
+     "subtitle": "Keyboard ASMR",
+     "hook": "Game nhảy leo tháp ASMR thư giãn! Giẫm bậc mềm cùng Vịt Dép ở 5 bản đồ chủ đề",
+     "line": "Nhảy ASMR, mỗi bước giẫm đều êm"
     },
     "tr": {
-     "title": "Tek Bir Hayat",
-     "subtitle": "Gerçek doğum olasılıklarına dayalı hayat simülasyonu",
-     "hook": "Dünyada rastgele bir noktada doğ; hayatının her yılı bir satıra sığsın. Yol ayrımlarında seçtiğin cevap hayatını değiştirir.",
-     "line": "Doğacağın yer bile şansa kalmış"
+     "title": "Wakppu Tower",
+     "subtitle": "Squishy ASMR",
+     "hook": "Bastıkça yumuşacık, rahatlatıcı bir ASMR oyunu! Terlikli Ördek'le 5 temalı haritayı tırman",
+     "line": "Her adımda yumuşacık ASMR zıplaması"
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.onelife",
-    "web": "https://dumbgamelab.com/play/one-life/",
-    "ios": "https://apps.apple.com/app/id6825928024"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.waxpputower",
+    "ios": "https://apps.apple.com/app/id6816299544"
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/onelife.png",
-   "shot": "shots/onelife.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/onelife.webp"
+   "iconUrl": "https://qqq1212341.github.io/games/icons/waxpputower.png",
+   "shot": "shots/waxpputower.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/waxpputower.webp"
   },
   {
-   "slug": "ppijukland",
-   "repo": "Ppijukland",
-   "title": "삐죽랜드",
-   "subtitle": "동물 손님이 찾아오는 놀이공원",
-   "hook": "개구리·구름·식빵 손님을 놀이기구에 태우고 핫도그·츄러스·음료를 직접 만들어요.",
-   "line": "동물 손님 태우는 놀이공원",
-   "genre": "tycoon",
-   "status": "released",
-   "icon": "icons/ppijukland.png",
-   "accent": "#f26b5b",
-   "links": {
-    "ios": "https://apps.apple.com/app/id6829152435",
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.ppijukland",
-    "web": "https://dumbgamelab.com/play/ppijukland/"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/ppijukland.png",
-   "shot": "shots/ppijukland.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/ppijukland.webp"
-  },
-  {
-   "slug": "chichicamp",
-   "repo": "ChichiCamp",
-   "title": "치치의 숲속 캠프",
-   "subtitle": "모으고 만들고 꾸미는 캠프",
-   "hook": "매일 아침 동물 손님이 찾아와요. 부탁을 들어주고 가구를 만들어 숲속 캠프를 꾸며요.",
-   "line": "동물 손님 부탁 들어주는 숲속 캠프",
+   "slug": "slimesimulator",
+   "repo": "SquishBloom",
+   "title": "슬라임 시뮬레이터: 액괴 말랑이 ASMR",
+   "subtitle": "만지고 만드는 슬라임 ASMR",
+   "hook": "누르고 늘리고 비틀면 슬라임 속 별과 하트가 손끝을 따라 움직여요. 색과 재료를 골라 나만의 슬라임도 만들어요.",
+   "line": "누르고 늘리면 반짝이가 따라오는 슬라임",
    "genre": "others",
    "status": "released",
-   "icon": "icons/chichicamp.png",
-   "accent": "#5fa04e",
+   "icon": "icons/slimesimulator.png",
+   "accent": "#f08ab4",
    "i18n": {
     "en": {
-     "title": "Chichi Camp",
-     "subtitle": "Gather, craft, decorate",
-     "hook": "Animal guests drop by every morning. Fill their requests, craft furniture and make the forest camp your own.",
-     "line": "Help animal guests at a forest camp"
+     "title": "Slime Making Simulator: ASMR",
+     "subtitle": "Squishy Slime ASMR",
+     "hook": "Press, stretch and swirl the slime, and the stars and hearts inside move with your fingers. Pick colors and mix-ins to make your own.",
+     "cameoName": "Mina",
+     "cameoRole": "Slime stationery-shop kid",
+     "line": "Stretch slime, sparkles follow along"
+    },
+    "ja": {
+     "title": "スライム作り：ASMR スクイーズ シミュレーター",
+     "subtitle": "スライムASMR",
+     "hook": "押して、伸ばして、ひねると、中の星とハートも指先に合わせて動きます。色や材料を選んで、自分だけのスライムも作れます。",
+     "cameoName": "ミナ",
+     "cameoRole": "スライムの文具店の子",
+     "line": "伸ばすとキラキラがついてくる"
+    },
+    "zh-Hans": {
+     "title": "史莱姆游戏：治愈 ASMR 捏捏乐模拟器",
+     "subtitle": "史莱姆 ASMR 捏捏乐",
+     "hook": "按压、拉长、扭转，史莱姆里的星星和爱心会跟着指尖一起动。还能挑颜色和配料，做出自己的史莱姆。",
+     "cameoName": "米娜",
+     "cameoRole": "史莱姆文具店的小朋友",
+     "line": "捏拉史莱姆，亮晶晶跟着走"
+    },
+    "zh-Hant": {
+     "title": "史萊姆遊戲：療癒 ASMR 捏捏樂模擬器",
+     "subtitle": "史萊姆 ASMR 捏捏樂",
+     "hook": "按壓、拉長、扭轉，史萊姆裡的星星和愛心會跟著指尖一起動。還能挑顏色和配料，做出自己的史萊姆。",
+     "cameoName": "米娜",
+     "cameoRole": "史萊姆文具店的小朋友",
+     "line": "捏拉史萊姆，亮晶晶跟著走"
+    },
+    "id": {
+     "title": "Slime Simulator: Bikin Slime",
+     "subtitle": "Slime ASMR Squishy",
+     "hook": "Tekan, tarik, dan putar slime, lalu bintang dan hati di dalamnya ikut bergerak mengikuti jarimu. Pilih warna dan bahan untuk bikin slime sendiri.",
+     "cameoName": "Mina",
+     "cameoRole": "Anak toko alat tulis slime",
+     "line": "Tarik slime, kilaunya ikut bergerak"
+    },
+    "th": {
+     "title": "เกมสไลม์: ทำสไลม์ ASMR",
+     "subtitle": "สไลม์ ASMR นุ่มนิ่ม",
+     "hook": "กด ดึง บิดสไลม์ แล้วดาวกับหัวใจข้างในจะขยับตามปลายนิ้ว เลือกสีและส่วนผสมเพื่อทำสไลม์ของตัวเองได้ด้วย",
+     "cameoName": "มีนา",
+     "cameoRole": "เด็กร้านเครื่องเขียนสไลม์",
+     "line": "ดึงสไลม์ แล้วประกายก็ตามมา"
+    },
+    "vi": {
+     "title": "Game Slime: Làm Slime ASMR",
+     "subtitle": "Slime ASMR mềm mịn",
+     "hook": "Bóp, kéo, vặn slime, sao và trái tim bên trong sẽ cử động theo đầu ngón tay. Chọn màu và nguyên liệu để tự làm slime của riêng bạn.",
+     "cameoName": "Mina",
+     "cameoRole": "Bé ở tiệm văn phòng phẩm slime",
+     "line": "Kéo slime, ánh lấp lánh đi theo"
     },
     "tr": {
-     "title": "Chichi'nin Orman Kampı",
-     "subtitle": "Topla, üret, süsle",
-     "hook": "Her sabah hayvan misafirler uğrar. İsteklerini yerine getir, mobilya üret ve orman kampını süsle.",
-     "line": "Orman kampında hayvanlara yardım et"
+     "title": "Slime Oyunu: Slime Yapma ASMR",
+     "subtitle": "Squishy Slime ASMR",
+     "hook": "Bas, uzat, bük; içindeki yıldızlar ve kalpler parmak ucunla birlikte hareket eder. Renk ve malzeme seçerek kendi slime karışımını yap.",
+     "cameoName": "Mina",
+     "cameoRole": "Slime kırtasiyesinin çocuğu",
+     "line": "Slime'ı uzat, parıltı peşinden gelir"
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.chichicamp",
-    "web": "https://dumbgamelab.itch.io/chichi-camp",
-    "ios": "https://apps.apple.com/app/id6828006422"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.slimesimulator",
+    "ios": "https://apps.apple.com/app/id6773779873"
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/chichicamp.png",
-   "shot": "shots/chichicamp.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/chichicamp.webp",
-   "_note": "2026-10-31 Play 1.0.1 게시(리스팅 200) — links.play 를 더하고 status released. web = itch 웹판"
+   "iconUrl": "https://qqq1212341.github.io/games/icons/slimesimulator.png",
+   "shot": "shots/slimesimulator.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/slimesimulator.webp",
+   "code": "SL",
+   "cameoName": "미나",
+   "cameoRole": "슬라임 문방구 꼬마"
   },
   {
    "slug": "dongnebakery",
@@ -733,6 +519,75 @@
    "cameoRole": "빵집 사장"
   },
   {
+   "slug": "gasstation",
+   "repo": "Gasstation",
+   "title": "주유소 키우기",
+   "subtitle": "차마다 들르는 순서가 다른 주유소",
+   "hook": "국도 옆 문 닫은 주유소를 물려받아 일곱 단계로 키워요. 차종마다 들르는 기물이 달라요.",
+   "line": "문 닫은 국도 주유소 다시 살리기",
+   "genre": "tycoon",
+   "status": "released",
+   "icon": "icons/gasstation.png",
+   "accent": "#e8892b",
+   "i18n": {
+    "en": {
+     "title": "Gas Station Tycoon",
+     "subtitle": "Every car has its own stops",
+     "hook": "Take over a closed gas station by the highway and grow it in seven stages. Each type of car visits different equipment.",
+     "line": "Revive a closed highway gas station"
+    },
+    "ja": {
+     "title": "ガソリンスタンド経営",
+     "subtitle": "車ごとに寄る順番が違うスタンド",
+     "hook": "国道沿いの閉まったガソリンスタンドを引き継いで、七段階で育てます。車種ごとに立ち寄る設備が違います。",
+     "line": "閉まった国道のスタンドを復活"
+    },
+    "zh-Hans": {
+     "title": "加油站经营大亨",
+     "subtitle": "每辆车停靠的顺序都不一样",
+     "hook": "接手国道边关了门的加油站，分七个阶段把它做大。不同车型会去不同的设备。",
+     "line": "让关门的国道加油站复活"
+    },
+    "zh-Hant": {
+     "title": "加油站經營大亨",
+     "subtitle": "每輛車停靠的順序都不一樣",
+     "hook": "接手國道旁關了門的加油站，分七個階段把它做大。不同車型會去不同的設備。",
+     "line": "讓關門的國道加油站復活"
+    },
+    "id": {
+     "title": "Kelola SPBU",
+     "subtitle": "Tiap mobil mampir dengan urutan berbeda",
+     "hook": "Warisi pom bensin tutup di pinggir jalan raya dan kembangkan lewat tujuh tahap. Tiap jenis mobil mampir ke perlengkapan yang berbeda.",
+     "line": "Hidupkan lagi pom bensin yang tutup"
+    },
+    "th": {
+     "title": "บริหารปั๊ม",
+     "subtitle": "รถแต่ละคันแวะไม่เหมือนกัน",
+     "hook": "รับช่วงปั๊มน้ำมันที่ปิดตัวข้างทางหลวงมาปั้นให้โตในเจ็ดขั้น รถแต่ละประเภทแวะอุปกรณ์ไม่เหมือนกัน",
+     "line": "ชุบชีวิตปั๊มน้ำมันที่ปิดตัว"
+    },
+    "vi": {
+     "title": "Game Trạm Xăng",
+     "subtitle": "Mỗi xe ghé một thứ tự khác nhau",
+     "hook": "Nhận lại trạm xăng đã đóng cửa bên quốc lộ và phát triển qua bảy giai đoạn. Mỗi loại xe ghé những thiết bị khác nhau.",
+     "line": "Cứu lại trạm xăng quốc lộ đã đóng"
+    },
+    "tr": {
+     "title": "Benzinlik Simülatör Oyunu",
+     "subtitle": "Her aracın benzinlikte uğradığı yerlerin sırası farklı",
+     "hook": "Devlet yolu kenarında kapanmış benzinliği devral ve yedi aşamada büyüt. Her araç türü farklı ekipmanı kullanır.",
+     "line": "Devlet yolundaki kapalı benzinliği aç"
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6836327122",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.gasstation"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/gasstation.png",
+   "shot": "shots/gasstation.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/gasstation.webp"
+  },
+  {
    "slug": "chichibrawl",
    "repo": "ChichiBrawl",
    "title": "트리거 트리오",
@@ -780,6 +635,26 @@
    "shot": "shots/chichibrawl.webp",
    "shotUrl": "https://qqq1212341.github.io/games/shots/chichibrawl.webp",
    "_note": "2026-11-16 Play 리스팅 200 실측으로 추가(크로스 프로모 목록 갱신 회차). iOS 는 심사 중이라 Play 링크만. 제목·부제·hook 은 docs/store play-listing·ios-listing 그대로"
+  },
+  {
+   "slug": "ppijukland",
+   "repo": "Ppijukland",
+   "title": "삐죽랜드",
+   "subtitle": "동물 손님이 찾아오는 놀이공원",
+   "hook": "개구리·구름·식빵 손님을 놀이기구에 태우고 핫도그·츄러스·음료를 직접 만들어요.",
+   "line": "동물 손님 태우는 놀이공원",
+   "genre": "tycoon",
+   "status": "released",
+   "icon": "icons/ppijukland.png",
+   "accent": "#f26b5b",
+   "links": {
+    "ios": "https://apps.apple.com/app/id6829152435",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.ppijukland",
+    "web": "https://dumbgamelab.com/play/ppijukland/"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/ppijukland.png",
+   "shot": "shots/ppijukland.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/ppijukland.webp"
   },
   {
    "slug": "breadorder",
@@ -850,73 +725,298 @@
    "shotUrl": "https://qqq1212341.github.io/games/shots/breadorder.webp"
   },
   {
-   "slug": "gasstation",
-   "repo": "Gasstation",
-   "title": "주유소 키우기",
-   "subtitle": "차마다 들르는 순서가 다른 주유소",
-   "hook": "국도 옆 문 닫은 주유소를 물려받아 일곱 단계로 키워요. 차종마다 들르는 기물이 달라요.",
-   "line": "문 닫은 국도 주유소 다시 살리기",
-   "genre": "tycoon",
+   "slug": "chichicamp",
+   "repo": "ChichiCamp",
+   "title": "치치의 숲속 캠프",
+   "subtitle": "모으고 만들고 꾸미는 캠프",
+   "hook": "매일 아침 동물 손님이 찾아와요. 부탁을 들어주고 가구를 만들어 숲속 캠프를 꾸며요.",
+   "line": "동물 손님 부탁 들어주는 숲속 캠프",
+   "genre": "others",
    "status": "released",
-   "icon": "icons/gasstation.png",
-   "accent": "#e8892b",
+   "icon": "icons/chichicamp.png",
+   "accent": "#5fa04e",
    "i18n": {
     "en": {
-     "title": "Gas Station Tycoon",
-     "subtitle": "Every car has its own stops",
-     "hook": "Take over a closed gas station by the highway and grow it in seven stages. Each type of car visits different equipment.",
-     "line": "Revive a closed highway gas station"
-    },
-    "ja": {
-     "title": "ガソリンスタンド経営",
-     "subtitle": "車ごとに寄る順番が違うスタンド",
-     "hook": "国道沿いの閉まったガソリンスタンドを引き継いで、七段階で育てます。車種ごとに立ち寄る設備が違います。",
-     "line": "閉まった国道のスタンドを復活"
-    },
-    "zh-Hans": {
-     "title": "加油站经营大亨",
-     "subtitle": "每辆车停靠的顺序都不一样",
-     "hook": "接手国道边关了门的加油站，分七个阶段把它做大。不同车型会去不同的设备。",
-     "line": "让关门的国道加油站复活"
-    },
-    "zh-Hant": {
-     "title": "加油站經營大亨",
-     "subtitle": "每輛車停靠的順序都不一樣",
-     "hook": "接手國道旁關了門的加油站，分七個階段把它做大。不同車型會去不同的設備。",
-     "line": "讓關門的國道加油站復活"
-    },
-    "id": {
-     "title": "Kelola SPBU",
-     "subtitle": "Tiap mobil mampir dengan urutan berbeda",
-     "hook": "Warisi pom bensin tutup di pinggir jalan raya dan kembangkan lewat tujuh tahap. Tiap jenis mobil mampir ke perlengkapan yang berbeda.",
-     "line": "Hidupkan lagi pom bensin yang tutup"
-    },
-    "th": {
-     "title": "บริหารปั๊ม",
-     "subtitle": "รถแต่ละคันแวะไม่เหมือนกัน",
-     "hook": "รับช่วงปั๊มน้ำมันที่ปิดตัวข้างทางหลวงมาปั้นให้โตในเจ็ดขั้น รถแต่ละประเภทแวะอุปกรณ์ไม่เหมือนกัน",
-     "line": "ชุบชีวิตปั๊มน้ำมันที่ปิดตัว"
-    },
-    "vi": {
-     "title": "Game Trạm Xăng",
-     "subtitle": "Mỗi xe ghé một thứ tự khác nhau",
-     "hook": "Nhận lại trạm xăng đã đóng cửa bên quốc lộ và phát triển qua bảy giai đoạn. Mỗi loại xe ghé những thiết bị khác nhau.",
-     "line": "Cứu lại trạm xăng quốc lộ đã đóng"
+     "title": "Chichi Camp",
+     "subtitle": "Gather, craft, decorate",
+     "hook": "Animal guests drop by every morning. Fill their requests, craft furniture and make the forest camp your own.",
+     "line": "Help animal guests at a forest camp"
     },
     "tr": {
-     "title": "Benzinlik Simülatör Oyunu",
-     "subtitle": "Her aracın benzinlikte uğradığı yerlerin sırası farklı",
-     "hook": "Devlet yolu kenarında kapanmış benzinliği devral ve yedi aşamada büyüt. Her araç türü farklı ekipmanı kullanır.",
-     "line": "Devlet yolundaki kapalı benzinliği aç"
+     "title": "Chichi'nin Orman Kampı",
+     "subtitle": "Topla, üret, süsle",
+     "hook": "Her sabah hayvan misafirler uğrar. İsteklerini yerine getir, mobilya üret ve orman kampını süsle.",
+     "line": "Orman kampında hayvanlara yardım et"
     }
    },
    "links": {
-    "ios": "https://apps.apple.com/app/id6836327122",
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.gasstation"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.chichicamp",
+    "web": "https://dumbgamelab.itch.io/chichi-camp",
+    "ios": "https://apps.apple.com/app/id6828006422"
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/gasstation.png",
-   "shot": "shots/gasstation.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/gasstation.webp"
+   "iconUrl": "https://qqq1212341.github.io/games/icons/chichicamp.png",
+   "shot": "shots/chichicamp.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/chichicamp.webp",
+   "_note": "2026-10-31 Play 1.0.1 게시(리스팅 200) — links.play 를 더하고 status released. web = itch 웹판"
+  },
+  {
+   "slug": "fishing-aquarium",
+   "repo": "FishingAquarium",
+   "title": "낚시게임: 물고기 키우기",
+   "subtitle": "3마리 합치면 심해어로 진화",
+   "hook": "부두에서 줄을 내려 물고기를 낚고, 어항에서 키워요. 같은 물고기 3마리를 합치면 더 이상한 심해어가 돼요.",
+   "line": "어둠 속 눈 빛나는 물고기를 낚아요",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/fishing-aquarium.png",
+   "accent": "#1fa8e0",
+   "i18n": {
+    "en": {
+     "title": "Fishing Game: Aquarium",
+     "subtitle": "Merge 3 fish into a deep-sea fish",
+     "hook": "Drop your line from the pier to catch fish, then raise them in your aquarium. Merge 3 of the same fish and they turn into an even stranger deep-sea creature.",
+     "line": "Hook glowing-eyed fish in the dark"
+    },
+    "ja": {
+     "title": "水族館ゲーム：釣って育てる",
+     "subtitle": "3匹合体で深海魚に進化",
+     "hook": "桟橋から釣り糸を垂らして魚を釣り、水槽で育てます。同じ魚を3匹合体させると、さらに奇妙な深海魚になります。",
+     "line": "暗闇で目が光る魚を釣り上げよう"
+    },
+    "zh-Hans": {
+     "title": "钓鱼游戏：养鱼水族箱",
+     "subtitle": "合并3条鱼进化成深海鱼",
+     "hook": "在码头抛竿钓鱼，再放进水族箱里养。把3条相同的鱼合并，就会变成更古怪的深海鱼。",
+     "line": "钓起黑暗中眼睛发光的鱼"
+    },
+    "zh-Hant": {
+     "title": "釣魚遊戲：養魚水族箱",
+     "subtitle": "合併3條魚進化成深海魚",
+     "hook": "在碼頭拋竿釣魚，再放進魚缸裡養。把3條相同的魚合併，就會變成更奇特的深海魚。",
+     "line": "釣起黑暗中眼睛發光的魚"
+    },
+    "id": {
+     "title": "Mancing Ikan: Akuarium",
+     "subtitle": "Gabungkan 3 ikan jadi ikan laut dalam",
+     "hook": "Turunkan kail dari dermaga untuk memancing ikan, lalu pelihara di akuarium. Gabungkan 3 ikan yang sama untuk menciptakan ikan laut dalam yang lebih aneh.",
+     "line": "Pancing ikan yang matanya menyala di kegelapan"
+    },
+    "th": {
+     "title": "เกมตกปลา: เลี้ยงปลาตู้",
+     "subtitle": "รวม 3 ตัวเป็นปลาทะเลลึก",
+     "hook": "หย่อนเบ็ดตกปลาที่ท่าเรือ แล้วเลี้ยงไว้ในตู้ปลา รวมปลาชนิดเดียวกัน 3 ตัวจะกลายเป็นปลาทะเลลึกสุดแปลก",
+     "line": "ตกปลาตาเรืองแสงในความมืด"
+    },
+    "vi": {
+     "title": "Game Câu Cá: Nuôi Cá",
+     "subtitle": "Ghép 3 thành cá biển sâu",
+     "hook": "Thả dây câu từ bến tàu để câu cá, rồi nuôi trong bể cá. Ghép 3 con cá giống nhau sẽ thành loài cá biển sâu kỳ lạ hơn.",
+     "line": "Câu những con cá có mắt phát sáng trong bóng tối"
+    },
+    "tr": {
+     "title": "Akvaryum Oyunu: Balık Tut",
+     "subtitle": "3 balık birleşince derin deniz balığı olur",
+     "hook": "İskeleden oltanı sarkıtıp balık tut, sonra akvaryumunda büyüt. Aynı 3 balığı birleştirirsen daha tuhaf bir derin deniz balığına dönüşür.",
+     "line": "Karanlıkta gözleri parlayan balıkları yakala"
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6844895369",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.fishingaquarium"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/fishing-aquarium.png",
+   "shot": "shots/fishing-aquarium.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/fishing-aquarium.webp"
+  },
+  {
+   "slug": "mergestampede",
+   "repo": "MergeStampede",
+   "title": "머지 스탬피드: 동물 합성게임",
+   "subtitle": "합치면 진화하는 머지게임 오토배틀",
+   "hook": "같은 동물을 합쳐 진화시키고, 문을 열어 군단을 3D 전장에 쏟아내는 머지 오토배틀",
+   "line": "같은 동물 합치면 진화하는 군단",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/mergestampede.png",
+   "accent": "#e48635",
+   "i18n": {
+    "en": {
+     "title": "Merge Stampede: Animal Battle",
+     "subtitle": "Drop, Merge & Auto Battle",
+     "hook": "Merge matching farm animals to evolve, then open the gate for a 3D auto battle",
+     "line": "Merge animals, evolve your army"
+    },
+    "ja": {
+     "title": "Merge Stampede: 動物合体オートバトル",
+     "subtitle": "落として合体、オートバトル",
+     "hook": "同じ動物を落として合体させて進化。扉を開けたら軍団が3Dの戦場で自動バトル",
+     "line": "同じ動物を合体、進化する軍団"
+    },
+    "zh-Hant": {
+     "title": "Merge Stampede: 動物合成大戰",
+     "subtitle": "丟下去、合成、自動戰鬥",
+     "hook": "動物合成遊戲：一樣的動物碰在一起就進化，打開門讓軍團衝上 3D 戰場自動戰鬥",
+     "line": "同款動物合成，軍團進化"
+    },
+    "id": {
+     "title": "Merge Stampede: Game Hewan",
+     "hook": "Gabung hewan yang sama agar berevolusi, lalu buka pintu untuk auto battle 3D",
+     "line": "Gabung hewan, pasukan berevolusi"
+    },
+    "th": {
+     "title": "Merge Stampede: เกมผสมสัตว์",
+     "subtitle": "หย่อน รวมร่าง แล้วสู้อัตโนมัติ",
+     "hook": "รวมสัตว์ตัวเหมือนกันให้วิวัฒนาการ แล้วเปิดประตูปล่อยกองทัพสู้เองในสนามรบ 3D",
+     "line": "รวมสัตว์ให้กองทัพวิวัฒน์"
+    },
+    "vi": {
+     "title": "Merge Stampede: Ghép thú",
+     "subtitle": "Thả, ghép thú và tự chiến đấu",
+     "hook": "Game hợp nhất động vật: ghép thú để tiến hóa rồi tung cả đàn ra trận 3D",
+     "line": "Ghép thú giống nhau, đàn quân tiến hóa"
+    },
+    "tr": {
+     "title": "Merge Stampede: Hayvan Birleştirme",
+     "subtitle": "Birleştir ve evrimleştir; savaş otomatik ilerler",
+     "hook": "Aynı hayvanları birleştirip evrimleştir, kapıyı açıp ordunu 3D savaş alanına sal; savaş otomatik ilerler.",
+     "line": "Aynı hayvanlar birleşince ordu evrilir"
+    }
+   },
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.mergestampede",
+    "ios": "https://apps.apple.com/app/id6790514141"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/mergestampede.png",
+   "shot": "shots/mergestampede.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/mergestampede.webp"
+  },
+  {
+   "slug": "mahjong",
+   "repo": "Mahjong16",
+   "title": "마작 대만 16장 - 할머니네 오프라인",
+   "subtitle": "할머니·외삼촌·사촌 언니와 한 판",
+   "hook": "마작 한 판 어때요? 할머니·외삼촌·사촌 언니와 치는 대만 16장, 인터넷 없이 혼자서.",
+   "line": "할머니 집 거실에서 대만 마작 한 판",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/mahjong.png",
+   "accent": "#2e8b57",
+   "i18n": {
+    "en": {
+     "title": "Mahjong Taiwan 16 Tile Offline",
+     "subtitle": "Mahjong with Grandma & Family",
+     "hook": "Mahjong with Grandma, Uncle & Cousin. 16-tile Taiwan rules, solo and offline."
+    },
+    "ja": {
+     "title": "麻雀 台湾16枚 - おばあちゃん家オフライン",
+     "subtitle": "おばあちゃん一家と囲む麻雀卓",
+     "hook": "麻雀を一局いかがですか？おばあちゃん・おじさん・いとこのお姉ちゃんと打つ台湾16枚、ネットなしでひとりでも。"
+    },
+    "zh-Hant": {
+     "title": "麻將 單機 台灣16張－阿嬤家",
+     "subtitle": "Mahjong 免網路 大字 三缺一",
+     "hook": "麻將來一局嗎？和阿嬤、舅舅、表姊打台灣16張，不用網路，自己也能開打。"
+    },
+    "zh-Hans": {
+     "title": "麻将单机版 台湾16张 阿嬷家",
+     "subtitle": "和奶奶、舅舅、堂姐来一局",
+     "hook": "麻将，来一局如何？和奶奶、舅舅、表姐一起打台湾16张，无需联网独自畅玩。"
+    },
+    "id": {
+     "title": "Mahjong Taiwan 16 Ubin Offline",
+     "subtitle": "Satu ronde bareng nenek, paman, dan kakak sepupu",
+     "hook": "Mahjong yuk? 16 ubin Taiwan bareng Nenek, Paman & Sepupu, solo offline."
+    },
+    "th": {
+     "title": "Mahjong ไต้หวัน 16 ใบ ออฟไลน์",
+     "subtitle": "เล่นสักตากับคุณยาย คุณน้า และลูกพี่ลูกน้อง",
+     "hook": "Mahjong ไต้หวัน 16 ใบ สักตาไหม เล่นคนเดียวออฟไลน์กับคุณยาย น้า และพี่สาว"
+    },
+    "vi": {
+     "title": "Mạt Chược Đài Loan 16 Quân",
+     "subtitle": "Làm một ván cùng bà, cậu và chị họ",
+     "hook": "Mạt chược nhé? Đài Loan 16 quân cùng bà, cậu, chị họ, một mình offline."
+    },
+    "tr": {
+     "title": "Mahjong Tayvan 16 Taş Offline",
+     "subtitle": "Büyükanne, dayı ve kuzenle bir el oyna",
+     "hook": "Mahjong'a ne dersin? Anneanne, dayı, kuzenle Tayvan 16 taş, internetsiz."
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6845763732",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.mahjong16"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/mahjong.png",
+   "_note": "2026-12-14 iOS lookup 실측(Play 는 아직 404)으로 추가(크로스 프로모 목록 갱신 회차). 문구는 Play·iOS listing 그대로"
+  },
+  {
+   "slug": "0913sample",
+   "repo": "0913Sample",
+   "title": "방구석뽑기왕: 크레인 실력 게임",
+   "subtitle": "집게 힘을 읽고 인형을 데려와요",
+   "hook": "집게는 누르면 내려가는 장난감이 아니에요. 케이블이 흔들리고 인형마다 무게가 달라서, 어떻게 물리느냐가 결과를 갈라요. 힘 게이지를 읽고 인형을 데려오세요.",
+   "line": "집게 힘 읽고 인형 데려오기",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/0913sample.png",
+   "accent": "#9442b0",
+   "i18n": {
+    "en": {
+     "title": "Room Claw: Crane Skill Game",
+     "subtitle": "Read the grip. Win the plush.",
+     "hook": "A claw machine you have to read. The cable swings, every plush has its own weight, and a strength gauge shows how well you gripped. Read it, carry it, win the plush.",
+     "line": "Read the claw's grip, win the plush"
+    },
+    "ja": {
+     "title": "おうちクレーン王：クレーン腕試しゲーム",
+     "subtitle": "アームの力を読んで、ぬいぐるみを連れて帰ろう",
+     "hook": "アームは、押せば下りるだけのおもちゃではありません。ケーブルが揺れて、ぬいぐるみごとに重さも違うので、どうつかむかで結果が分かれます。パワーゲージを読んで、ぬいぐるみを連れて帰りましょう。",
+     "line": "アームの力を読んで連れて帰ろう"
+    },
+    "zh-Hans": {
+     "title": "宅家抓娃娃王：娃娃机技巧游戏",
+     "subtitle": "读懂爪力，把娃娃带回家",
+     "hook": "爪子可不是按一下就往下落的玩具。吊绳会晃，每只娃娃重量不同，怎么抓决定结果。看懂力度条，把娃娃带回家。",
+     "line": "看懂爪力，把娃娃带回家"
+    },
+    "zh-Hant": {
+     "title": "宅家夾娃娃王：夾娃娃實力遊戲",
+     "subtitle": "讀懂爪子力道，把娃娃帶回家",
+     "hook": "爪子不是按下去就會落下的玩具。纜繩會晃，每隻娃娃的重量也不同，怎麼夾住決定了結果。讀懂力道條，把娃娃帶回家吧。",
+     "line": "讀懂爪力，把娃娃帶回家"
+    },
+    "id": {
+     "title": "Room Claw: Game Skill Capit",
+     "subtitle": "Baca tenaga capit, bawa boneka",
+     "hook": "Capit bukan sekadar mainan yang ditekan lalu turun. Kabel bergoyang, bobot tiap boneka beda, jadi cara mencengkeram menentukan hasil. Baca kekuatan capit, bawa bonekanya.",
+     "line": "Baca capit, bawa pulang boneka"
+    },
+    "th": {
+     "title": "ราชาตู้คีบ: เกมคีบสายฝีมือ",
+     "subtitle": "อ่านแรงก้ามคีบ พาตุ๊กตากลับมา",
+     "hook": "ก้ามคีบไม่ใช่ของเล่นที่กดแล้วหย่อนลงไปเฉย ๆ สายเคเบิลแกว่ง ตุ๊กตาแต่ละตัวหนักไม่เท่ากัน วิธีที่ก้ามคีบจับจึงชี้ขาดผล ลองอ่านเกจแรงแล้วพาตุ๊กตากลับมาให้ได้",
+     "line": "อ่านแรงคีบ พาตุ๊กตากลับบ้าน"
+    },
+    "vi": {
+     "title": "Room Claw: Game Kỹ Năng Gắp",
+     "subtitle": "Đọc lực càng, đưa thú bông về",
+     "hook": "Càng gắp không phải đồ chơi cứ bấm là hạ xuống. Dây cáp đung đưa, mỗi bé thú bông nặng nhẹ khác nhau nên cách kẹp quyết định kết quả. Đọc thanh lực rồi đưa thú bông về.",
+     "line": "Đọc lực càng, đưa thú bông về"
+    },
+    "tr": {
+     "title": "Room Claw: Peluş Kapma Oyunu",
+     "subtitle": "Güç göstergesini oku, peluşu kazan",
+     "hook": "Bu pençe basınca inen bir oyuncak değil. Kablo sallanır, her peluşun ağırlığı farklıdır; nasıl kavradığın sonucu belirler. Güç göstergesini oku ve peluşu eve götür.",
+     "line": "Güç göstergesini oku, peluşu eve götür"
+    }
+   },
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.bangguseokclaw"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/0913sample.png",
+   "shot": "shots/0913sample.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/0913sample.webp"
   },
   {
    "slug": "airport",
@@ -1107,235 +1207,101 @@
    "shotUrl": "https://qqq1212341.github.io/games/shots/bakerymerge.webp"
   },
   {
-   "slug": "0913sample",
-   "repo": "0913Sample",
-   "title": "방구석뽑기왕: 크레인 실력 게임",
-   "subtitle": "집게 힘을 읽고 인형을 데려와요",
-   "hook": "집게는 누르면 내려가는 장난감이 아니에요. 케이블이 흔들리고 인형마다 무게가 달라서, 어떻게 물리느냐가 결과를 갈라요. 힘 게이지를 읽고 인형을 데려오세요.",
-   "line": "집게 힘 읽고 인형 데려오기",
+   "slug": "wordchain",
+   "repo": "Wordchain",
+   "title": "치치의 타자 배틀",
+   "subtitle": "잰말놀이 빨리 치기",
+   "hook": "치치와 같은 말을 동시에 쳐요. 간장 공장 공장장을 치치보다 먼저 끝까지 치면 이겨요.",
+   "line": "간장 공장 공장장, 치치보다 빨리",
    "genre": "others",
    "status": "released",
-   "icon": "icons/0913sample.png",
-   "accent": "#9442b0",
+   "icon": "icons/wordchain.png",
+   "accent": "#e8833a",
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.wordchain"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/wordchain.png",
+   "shot": "shots/wordchain.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/wordchain.webp"
+  },
+  {
+   "slug": "chichisurvivor",
+   "repo": "ChichiSurvivor",
+   "title": "치치의 털뭉치",
+   "subtitle": "3D 뱀서라이크",
+   "hook": "털뭉치를 굴려 적을 붙이며 커지고, 10분 동안 보스 3마리를 쓰러뜨려요.",
+   "line": "털뭉치 굴려 커지며 10분 버티기",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/chichisurvivor.png",
+   "accent": "#f08a2c",
+   "links": {
+    "ios": "https://apps.apple.com/app/id6827116584"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/chichisurvivor.png",
+   "shot": "shots/chichisurvivor.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/chichisurvivor.webp"
+  },
+  {
+   "slug": "dragondig",
+   "repo": "DragonDig",
+   "title": "용뼈 박물관: 화석 발굴 타이쿤",
+   "subtitle": "흙을 파고 용을 세우는 힐링 게임",
+   "hook": "용의 뼈를 캐서 텅 빈 박물관에 세워요. 도구를 벼려 더 깊이 파는 힐링 발굴 타이쿤.",
+   "line": "흙을 파서 용뼈를 세우는 박물관",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/dragondig.png",
+   "accent": "#b9772f",
    "i18n": {
     "en": {
-     "title": "Room Claw: Crane Skill Game",
-     "subtitle": "Read the grip. Win the plush.",
-     "hook": "A claw machine you have to read. The cable swings, every plush has its own weight, and a strength gauge shows how well you gripped. Read it, carry it, win the plush.",
-     "line": "Read the claw's grip, win the plush"
+     "title": "Dragon Bone Dig: Fossil Tycoon",
+     "subtitle": "Dig Fossils, Rebuild Dragons",
+     "hook": "Dig up dragon bones, fill an empty museum, upgrade tools. A cozy tycoon game!"
     },
     "ja": {
-     "title": "おうちクレーン王：クレーン腕試しゲーム",
-     "subtitle": "アームの力を読んで、ぬいぐるみを連れて帰ろう",
-     "hook": "アームは、押せば下りるだけのおもちゃではありません。ケーブルが揺れて、ぬいぐるみごとに重さも違うので、どうつかむかで結果が分かれます。パワーゲージを読んで、ぬいぐるみを連れて帰りましょう。",
-     "line": "アームの力を読んで連れて帰ろう"
+     "title": "竜の骨博物館：化石発掘・経営ゲーム",
+     "subtitle": "土を掘って竜を展示する癒し系ゲーム",
+     "hook": "竜の骨を掘り、からっぽの博物館に展示しよう。道具を鍛えてより深く掘り進める、癒し系発掘経営ゲーム。"
+    },
+    "zh-Hant": {
+     "title": "龍骨博物館：化石挖掘大亨",
+     "subtitle": "挖土組出巨龍的療癒系小遊戲",
+     "hook": "挖出龍骨，讓巨龍在空蕩的博物館裡重新站起來。升級工具越挖越深的療癒系考古大亨！"
     },
     "zh-Hans": {
-     "title": "宅家抓娃娃王：娃娃机技巧游戏",
-     "subtitle": "读懂爪力，把娃娃带回家",
-     "hook": "爪子可不是按一下就往下落的玩具。吊绳会晃，每只娃娃重量不同，怎么抓决定结果。看懂力度条，把娃娃带回家。",
-     "line": "看懂爪力，把娃娃带回家"
-    },
-    "zh-Hant": {
-     "title": "宅家夾娃娃王：夾娃娃實力遊戲",
-     "subtitle": "讀懂爪子力道，把娃娃帶回家",
-     "hook": "爪子不是按下去就會落下的玩具。纜繩會晃，每隻娃娃的重量也不同，怎麼夾住決定了結果。讀懂力道條，把娃娃帶回家吧。",
-     "line": "讀懂爪力，把娃娃帶回家"
+     "title": "龙骨博物馆：化石挖掘模拟经营",
+     "subtitle": "挖土拼龙骨的休闲治愈游戏",
+     "hook": "挖掘龙骨，在空荡荡的博物馆里逐一拼装展出。升级工具，向更深处探索的治愈系挖掘经营游戏。"
     },
     "id": {
-     "title": "Room Claw: Game Skill Capit",
-     "subtitle": "Baca tenaga capit, bawa boneka",
-     "hook": "Capit bukan sekadar mainan yang ditekan lalu turun. Kabel bergoyang, bobot tiap boneka beda, jadi cara mencengkeram menentukan hasil. Baca kekuatan capit, bawa bonekanya.",
-     "line": "Baca capit, bawa pulang boneka"
+     "title": "Dragon Bone Dig: Tycoon Fosil",
+     "subtitle": "Game Santai Gali & Rakit Naga",
+     "hook": "Gali tulang naga, isi museum kosong. Tycoon santai: asah alat, gali lebih dalam."
     },
     "th": {
-     "title": "ราชาตู้คีบ: เกมคีบสายฝีมือ",
-     "subtitle": "อ่านแรงก้ามคีบ พาตุ๊กตากลับมา",
-     "hook": "ก้ามคีบไม่ใช่ของเล่นที่กดแล้วหย่อนลงไปเฉย ๆ สายเคเบิลแกว่ง ตุ๊กตาแต่ละตัวหนักไม่เท่ากัน วิธีที่ก้ามคีบจับจึงชี้ขาดผล ลองอ่านเกจแรงแล้วพาตุ๊กตากลับมาให้ได้",
-     "line": "อ่านแรงคีบ พาตุ๊กตากลับบ้าน"
+     "title": "พิพิธภัณฑ์กระดูกมังกร: ไทคูน",
+     "subtitle": "ขุดดินจัดแสดงมังกร เกมสายชิล",
+     "hook": "ขุดกระดูกมังกรมาจัดแสดงในพิพิธภัณฑ์ว่างๆ อัปเครื่องมือ ขุดลึกขึ้น เกมไทคูนสายชิล"
     },
     "vi": {
-     "title": "Room Claw: Game Kỹ Năng Gắp",
-     "subtitle": "Đọc lực càng, đưa thú bông về",
-     "hook": "Càng gắp không phải đồ chơi cứ bấm là hạ xuống. Dây cáp đung đưa, mỗi bé thú bông nặng nhẹ khác nhau nên cách kẹp quyết định kết quả. Đọc thanh lực rồi đưa thú bông về.",
-     "line": "Đọc lực càng, đưa thú bông về"
+     "title": "Dragon Bone Dig: Hóa thạch",
+     "subtitle": "Đào xương ráp rồng, thư giãn",
+     "hook": "Đào hóa thạch rồng, dựng trong bảo tàng trống. Rèn đồ nghề, đào sâu, thư giãn."
     },
     "tr": {
-     "title": "Room Claw: Peluş Kapma Oyunu",
-     "subtitle": "Güç göstergesini oku, peluşu kazan",
-     "hook": "Bu pençe basınca inen bir oyuncak değil. Kablo sallanır, her peluşun ağırlığı farklıdır; nasıl kavradığın sonucu belirler. Güç göstergesini oku ve peluşu eve götür.",
-     "line": "Güç göstergesini oku, peluşu eve götür"
+     "title": "Ejderha Kemiği Kazısı: Fosil Tycoon",
+     "subtitle": "Toprağı kazıp ejderha iskeletlerini birleştirdiğin rahatlatıcı oyun",
+     "hook": "Ejderha kemiklerini çıkarıp bomboş müzeni doldur. Aletlerini geliştirip daha derine ineceğin huzurlu bir kazı oyunu."
     }
    },
    "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.bangguseokclaw"
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.dragondig"
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/0913sample.png",
-   "shot": "shots/0913sample.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/0913sample.webp"
-  },
-  {
-   "slug": "mergestampede",
-   "repo": "MergeStampede",
-   "title": "머지 스탬피드: 동물 합성게임",
-   "subtitle": "합치면 진화하는 머지게임 오토배틀",
-   "hook": "같은 동물을 합쳐 진화시키고, 문을 열어 군단을 3D 전장에 쏟아내는 머지 오토배틀",
-   "line": "같은 동물 합치면 진화하는 군단",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/mergestampede.png",
-   "accent": "#e48635",
-   "i18n": {
-    "en": {
-     "title": "Merge Stampede: Animal Battle",
-     "subtitle": "Drop, Merge & Auto Battle",
-     "hook": "Merge matching farm animals to evolve, then open the gate for a 3D auto battle",
-     "line": "Merge animals, evolve your army"
-    },
-    "ja": {
-     "title": "Merge Stampede: 動物合体オートバトル",
-     "subtitle": "落として合体、オートバトル",
-     "hook": "同じ動物を落として合体させて進化。扉を開けたら軍団が3Dの戦場で自動バトル",
-     "line": "同じ動物を合体、進化する軍団"
-    },
-    "zh-Hant": {
-     "title": "Merge Stampede: 動物合成大戰",
-     "subtitle": "丟下去、合成、自動戰鬥",
-     "hook": "動物合成遊戲：一樣的動物碰在一起就進化，打開門讓軍團衝上 3D 戰場自動戰鬥",
-     "line": "同款動物合成，軍團進化"
-    },
-    "id": {
-     "title": "Merge Stampede: Game Hewan",
-     "hook": "Gabung hewan yang sama agar berevolusi, lalu buka pintu untuk auto battle 3D",
-     "line": "Gabung hewan, pasukan berevolusi"
-    },
-    "th": {
-     "title": "Merge Stampede: เกมผสมสัตว์",
-     "subtitle": "หย่อน รวมร่าง แล้วสู้อัตโนมัติ",
-     "hook": "รวมสัตว์ตัวเหมือนกันให้วิวัฒนาการ แล้วเปิดประตูปล่อยกองทัพสู้เองในสนามรบ 3D",
-     "line": "รวมสัตว์ให้กองทัพวิวัฒน์"
-    },
-    "vi": {
-     "title": "Merge Stampede: Ghép thú",
-     "subtitle": "Thả, ghép thú và tự chiến đấu",
-     "hook": "Game hợp nhất động vật: ghép thú để tiến hóa rồi tung cả đàn ra trận 3D",
-     "line": "Ghép thú giống nhau, đàn quân tiến hóa"
-    },
-    "tr": {
-     "title": "Merge Stampede: Hayvan Birleştirme",
-     "subtitle": "Birleştir ve evrimleştir; savaş otomatik ilerler",
-     "hook": "Aynı hayvanları birleştirip evrimleştir, kapıyı açıp ordunu 3D savaş alanına sal; savaş otomatik ilerler.",
-     "line": "Aynı hayvanlar birleşince ordu evrilir"
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.mergestampede",
-    "ios": "https://apps.apple.com/app/id6790514141"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/mergestampede.png",
-   "shot": "shots/mergestampede.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/mergestampede.webp"
-  },
-  {
-   "slug": "brainrotheist",
-   "repo": "Brainrotheist",
-   "title": "치치의 브레인롯 털이",
-   "subtitle": "생물 모아 남의 기지 터는 게임",
-   "hook": "이상한 생물을 사 모아 돈을 벌고, 경비 몰래 남의 기지에서 훔쳐 오는 방치형 게임",
-   "line": "이상한 생물 모아 남의 기지 털기",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/brainrotheist.png",
-   "accent": "#d6453a",
-   "i18n": {
-    "en": {
-     "title": "Brainrot Heist: Chichi",
-     "subtitle": "Collect, steal, idle tycoon",
-     "hook": "Collect weird creatures, earn cash, and sneak into other bases to steal theirs.",
-     "line": "Collect weird creatures, raid bases"
-    },
-    "tr": {
-     "title": "Chichi'nin Brainrot Soygunu",
-     "subtitle": "Yaratık topla, başkasının üssünü soy",
-     "hook": "Garip yaratıklar satın alıp para kazan, nöbetçilere yakalanmadan başkalarının üssünden çal. Bir idle oyunu.",
-     "line": "Yaratık topla, rakibin üssünü soy"
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.brainrotheist"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/brainrotheist.png",
-   "shot": "shots/brainrotheist.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/brainrotheist.webp",
-   "_note": "2026-11-12 Play 리스팅 200 실측으로 추가(크로스 프로모 목록 갱신 회차). en 문구는 docs/store/listing.json 그대로"
-  },
-  {
-   "slug": "chichiroulette",
-   "repo": "ChichiRoulette",
-   "title": "점심 메뉴 룰렛 돌림판 - 치치의 결정 룰렛",
-   "subtitle": "점심 메뉴, 벌칙, 순서 정하기",
-   "hook": "항목을 넣고 돌리면 치치가 마이크를 들고 결과를 발표해요. 점심 메뉴, 벌칙, 순서 정하기까지 가입 없이 바로 쓸 수 있어요.",
-   "line": "점심 메뉴, 돌려서 바로 정하기",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/chichiroulette.png",
-   "accent": "#fdaa4c",
-   "i18n": {
-    "en": {
-     "title": "Spin the Wheel: Chichi's Picks",
-     "subtitle": "Decision Maker & Random Picker",
-     "hook": "Add your options, spin the wheel, and Chichi announces the result with a mic. Lunch, dares, turn order: decide in seconds, no sign-up.",
-     "line": "Lunch picked in one spin"
-    },
-    "ja": {
-     "title": "ランチ決めルーレット - チーチーの決定ルーレット",
-     "subtitle": "ランチ・罰ゲーム・順番決め",
-     "hook": "項目を入れて回すと、チーチーがマイクを持って結果を発表します。ランチ、罰ゲーム、順番決めまで、登録なしですぐ使えます。",
-     "line": "ランチ、回して即決"
-    },
-    "zh-Hans": {
-     "title": "吃什么转盘抽签 - 芝芝的决定转盘",
-     "subtitle": "午饭、惩罚、决定顺序",
-     "hook": "输入选项、转动转盘，芝芝就会拿起麦克风宣布结果。午饭、惩罚到排顺序，免注册马上用。",
-     "line": "午饭吃啥，转一下就定"
-    },
-    "zh-Hant": {
-     "title": "吃什麼抽籤轉盤 - 芝芝的決定轉盤",
-     "subtitle": "午餐、懲罰、決定順序",
-     "hook": "輸入選項、轉動轉盤，芝芝就會拿起麥克風宣布結果。午餐、懲罰到排順序，免註冊馬上用。",
-     "line": "午餐吃啥，轉一下就定"
-    },
-    "id": {
-     "title": "Roda Putar Acak - Chichi",
-     "subtitle": "Menu makan, hukuman, giliran",
-     "hook": "Masukkan opsi lalu putar, dan Chichi mengumumkan hasilnya dengan mikrofon. Dari menu makan siang, hukuman, sampai giliran, langsung pakai tanpa daftar.",
-     "line": "Menu makan siang, putar langsung"
-    },
-    "th": {
-     "title": "วงล้อสุ่มกินอะไรดี - วงล้อชิชิ",
-     "subtitle": "มื้อเที่ยง บทลงโทษ จัดลำดับ",
-     "hook": "ใส่ตัวเลือกแล้วหมุน ชิชิจะถือไมค์ประกาศผลให้ ตั้งแต่มื้อเที่ยง บทลงโทษ ไปจนถึงจัดลำดับ ใช้ได้ทันทีโดยไม่ต้องสมัคร",
-     "line": "เมนูมื้อเที่ยง หมุนแล้วจบ"
-    },
-    "vi": {
-     "title": "Vòng Quay Ăn Gì - Chichi",
-     "subtitle": "Món trưa, hình phạt, thứ tự",
-     "hook": "Nhập các mục rồi quay, Chichi sẽ cầm micro công bố kết quả. Từ món trưa, hình phạt đến xếp thứ tự, dùng ngay không cần đăng ký.",
-     "line": "Món trưa, quay một phát là chốt"
-    },
-    "tr": {
-     "title": "Öğle Yemeği Çarkı: Chichi'nin Kararı",
-     "subtitle": "Öğle yemeği, ceza, sıra belirle",
-     "hook": "Seçeneklerini ekle ve çevir; Chichi mikrofonla sonucu duyurur. Öğle yemeğini, cezayı veya sırayı belirlemek için çarkı üye olmadan hemen kullan.",
-     "line": "Öğle yemeğini tek çevirişte seç"
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.roulette"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/chichiroulette.png",
-   "shot": "shots/chichiroulette.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/chichiroulette.webp"
+   "iconUrl": "https://qqq1212341.github.io/games/icons/dragondig.png",
+   "shot": "shots/dragondig.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/dragondig.webp",
+   "_note": "2026-12-31 Play 리스팅 200 실측으로 추가(크로스 프로모 목록 갱신 회차 · iOS 는 아직 라이브 아님). 문구는 Play·iOS listing 그대로, tr 만 Gemini 초안"
   },
   {
    "slug": "bakerydash",
@@ -1406,40 +1372,264 @@
    "shotUrl": "https://qqq1212341.github.io/games/shots/bakerydash.webp"
   },
   {
-   "slug": "wordchain",
-   "repo": "Wordchain",
-   "title": "치치의 타자 배틀",
-   "subtitle": "잰말놀이 빨리 치기",
-   "hook": "치치와 같은 말을 동시에 쳐요. 간장 공장 공장장을 치치보다 먼저 끝까지 치면 이겨요.",
-   "line": "간장 공장 공장장, 치치보다 빨리",
+   "slug": "chichiroulette",
+   "repo": "ChichiRoulette",
+   "title": "점심 메뉴 룰렛 돌림판 - 치치의 결정 룰렛",
+   "subtitle": "점심 메뉴, 벌칙, 순서 정하기",
+   "hook": "항목을 넣고 돌리면 치치가 마이크를 들고 결과를 발표해요. 점심 메뉴, 벌칙, 순서 정하기까지 가입 없이 바로 쓸 수 있어요.",
+   "line": "점심 메뉴, 돌려서 바로 정하기",
    "genre": "others",
    "status": "released",
-   "icon": "icons/wordchain.png",
-   "accent": "#e8833a",
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.wordchain"
+   "icon": "icons/chichiroulette.png",
+   "accent": "#fdaa4c",
+   "i18n": {
+    "en": {
+     "title": "Spin the Wheel: Chichi's Picks",
+     "subtitle": "Decision Maker & Random Picker",
+     "hook": "Add your options, spin the wheel, and Chichi announces the result with a mic. Lunch, dares, turn order: decide in seconds, no sign-up.",
+     "line": "Lunch picked in one spin"
+    },
+    "ja": {
+     "title": "ランチ決めルーレット - チーチーの決定ルーレット",
+     "subtitle": "ランチ・罰ゲーム・順番決め",
+     "hook": "項目を入れて回すと、チーチーがマイクを持って結果を発表します。ランチ、罰ゲーム、順番決めまで、登録なしですぐ使えます。",
+     "line": "ランチ、回して即決"
+    },
+    "zh-Hans": {
+     "title": "吃什么转盘抽签 - 芝芝的决定转盘",
+     "subtitle": "午饭、惩罚、决定顺序",
+     "hook": "输入选项、转动转盘，芝芝就会拿起麦克风宣布结果。午饭、惩罚到排顺序，免注册马上用。",
+     "line": "午饭吃啥，转一下就定"
+    },
+    "zh-Hant": {
+     "title": "吃什麼抽籤轉盤 - 芝芝的決定轉盤",
+     "subtitle": "午餐、懲罰、決定順序",
+     "hook": "輸入選項、轉動轉盤，芝芝就會拿起麥克風宣布結果。午餐、懲罰到排順序，免註冊馬上用。",
+     "line": "午餐吃啥，轉一下就定"
+    },
+    "id": {
+     "title": "Roda Putar Acak - Chichi",
+     "subtitle": "Menu makan, hukuman, giliran",
+     "hook": "Masukkan opsi lalu putar, dan Chichi mengumumkan hasilnya dengan mikrofon. Dari menu makan siang, hukuman, sampai giliran, langsung pakai tanpa daftar.",
+     "line": "Menu makan siang, putar langsung"
+    },
+    "th": {
+     "title": "วงล้อสุ่มกินอะไรดี - วงล้อชิชิ",
+     "subtitle": "มื้อเที่ยง บทลงโทษ จัดลำดับ",
+     "hook": "ใส่ตัวเลือกแล้วหมุน ชิชิจะถือไมค์ประกาศผลให้ ตั้งแต่มื้อเที่ยง บทลงโทษ ไปจนถึงจัดลำดับ ใช้ได้ทันทีโดยไม่ต้องสมัคร",
+     "line": "เมนูมื้อเที่ยง หมุนแล้วจบ"
+    },
+    "vi": {
+     "title": "Vòng Quay Ăn Gì - Chichi",
+     "subtitle": "Món trưa, hình phạt, thứ tự",
+     "hook": "Nhập các mục rồi quay, Chichi sẽ cầm micro công bố kết quả. Từ món trưa, hình phạt đến xếp thứ tự, dùng ngay không cần đăng ký.",
+     "line": "Món trưa, quay một phát là chốt"
+    },
+    "tr": {
+     "title": "Öğle Yemeği Çarkı: Chichi'nin Kararı",
+     "subtitle": "Öğle yemeği, ceza, sıra belirle",
+     "hook": "Seçeneklerini ekle ve çevir; Chichi mikrofonla sonucu duyurur. Öğle yemeğini, cezayı veya sırayı belirlemek için çarkı üye olmadan hemen kullan.",
+     "line": "Öğle yemeğini tek çevirişte seç"
+    }
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/wordchain.png",
-   "shot": "shots/wordchain.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/wordchain.webp"
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.roulette"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/chichiroulette.png",
+   "shot": "shots/chichiroulette.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/chichiroulette.webp"
   },
   {
-   "slug": "chichisurvivor",
-   "repo": "ChichiSurvivor",
-   "title": "치치의 털뭉치",
-   "subtitle": "3D 뱀서라이크",
-   "hook": "털뭉치를 굴려 적을 붙이며 커지고, 10분 동안 보스 3마리를 쓰러뜨려요.",
-   "line": "털뭉치 굴려 커지며 10분 버티기",
+   "slug": "pcbangalba",
+   "repo": "PCAlbaSimulator",
+   "title": "PC방 키우기",
+   "subtitle": "방치형 타이쿤",
+   "hook": "망해가는 동네 PC방을 물려받아 골목에서 전국구로",
+   "line": "망한 동네 PC방을 전국 1등으로",
+   "genre": "tycoon",
+   "status": "released",
+   "icon": "icons/pcbangalba.png",
+   "accent": "#3aa0ff",
+   "i18n": {
+    "en": {
+     "title": "PC Cafe Tycoon",
+     "subtitle": "Idle Tycoon",
+     "hook": "Take over a dying internet cafe and grow it nationwide",
+     "cameoName": "Junseo",
+     "cameoRole": "PC cafe part-timer",
+     "line": "Dying PC cafe to No. 1 nationwide"
+    },
+    "ja": {
+     "title": "ネットカフェ育成",
+     "subtitle": "放置タイクーン",
+     "hook": "潰れかけの町のネットカフェを継いで全国区へ",
+     "cameoName": "ジュンソ",
+     "cameoRole": "ネットカフェのバイト",
+     "line": "寂れたネットカフェを全国1位に"
+    },
+    "zh-Hans": {
+     "title": "网吧养成记",
+     "subtitle": "放置经营",
+     "hook": "接手濒临倒闭的社区网吧，一路开到全国",
+     "cameoName": "俊瑞",
+     "cameoRole": "网吧兼职",
+     "line": "倒闭网吧逆袭全国第1"
+    },
+    "zh-Hant": {
+     "title": "網咖養成記",
+     "subtitle": "放置經營",
+     "hook": "接手瀕臨倒閉的社區網咖，一路開到全國",
+     "cameoName": "俊瑞",
+     "cameoRole": "網咖兼職",
+     "line": "倒閉網咖逆襲全國第1"
+    },
+    "id": {
+     "title": "Bangun Warnet",
+     "subtitle": "Tycoon Idle",
+     "hook": "Warisi warnet yang hampir bangkrut, besarkan sampai seluruh negeri",
+     "cameoName": "Junseo",
+     "cameoRole": "Pegawai warnet",
+     "line": "Warnet bangkrut jadi nomor 1 nasional"
+    },
+    "th": {
+     "title": "เปิดร้านเน็ต",
+     "subtitle": "เกมไอเดิล",
+     "hook": "รับช่วงร้านเน็ตเล็ก ๆ ที่กำลังจะเจ๊ง แล้วขยายให้ทั่วประเทศ",
+     "cameoName": "จุนซอ",
+     "cameoRole": "พนักงานร้านเน็ต",
+     "line": "ร้านเน็ตเจ๊ง สู่ที่ 1 ในประเทศ"
+    },
+    "vi": {
+     "title": "Nuôi Quán Net",
+     "subtitle": "Tycoon Nhàn Rỗi",
+     "hook": "Tiếp quản quán net sắp phá sản và mở rộng ra cả nước",
+     "cameoName": "Junseo",
+     "cameoRole": "Nhân viên quán net",
+     "line": "Quán net sắp phá sản lên top 1 cả nước"
+    },
+    "tr": {
+     "title": "İnternet Kafe İşletme Oyunu",
+     "subtitle": "Idle Tycoon",
+     "hook": "Batmak üzere olan mahalle internet kafesini devral, ülke çapında bir işletmeye dönüştür.",
+     "cameoName": "Junseo",
+     "cameoRole": "İnternet kafede yarı zamanlı çalışan",
+     "line": "Batık kafeyi ülkenin 1 numarası yap"
+    }
+   },
+   "links": {
+    "ios": "https://apps.apple.com/app/id6779939467",
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.pcbangalba",
+    "web": "https://dumbgamelab.com/play/pcbang-alba-sim/"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/pcbangalba.png",
+   "shot": "shots/pcbangalba.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/pcbangalba.webp",
+   "code": "PC",
+   "cameoName": "준서",
+   "cameoRole": "PC방 알바"
+  },
+  {
+   "slug": "onelife",
+   "repo": "OneLife",
+   "title": "한 번뿐인 인생",
+   "subtitle": "실제 출생 확률로 사는 인생 시뮬레이션",
+   "hook": "지구 위 무작위 한 점에 태어나 한 해에 한 줄씩 살아요. 갈림길에서 고른 답이 내 삶을 바꿔요.",
+   "line": "어디서 태어날지부터 운에 맡기는 인생",
    "genre": "others",
    "status": "released",
-   "icon": "icons/chichisurvivor.png",
-   "accent": "#f08a2c",
-   "links": {
-    "ios": "https://apps.apple.com/app/id6827116584"
+   "icon": "icons/onelife.png",
+   "accent": "#e0884a",
+   "i18n": {
+    "en": {
+     "title": "One Life",
+     "subtitle": "Live one life by real birth odds",
+     "hook": "Get born on a random dot on Earth and live one line a year. The answer you pick at each crossroad changes your life.",
+     "line": "Even where you're born is luck"
+    },
+    "ja": {
+     "title": "一度きりの人生",
+     "subtitle": "実際の出生確率で生きる人生シミュレーション",
+     "hook": "地球上のランダムな一点に生まれて、一年に一行ずつ生きていきます。分かれ道で選んだ答えが人生を変えます。",
+     "line": "生まれる場所から運任せの人生"
+    },
+    "zh-Hans": {
+     "title": "仅此一次的人生",
+     "subtitle": "按真实出生概率度过一生的人生模拟",
+     "hook": "出生在地球上随机的一点，一年一行地走完一生。岔路口选的答案会改变你的人生。",
+     "line": "连出生地都靠运气的人生"
+    },
+    "zh-Hant": {
+     "title": "僅此一次的人生",
+     "subtitle": "依真實出生機率度過一生的人生模擬",
+     "hook": "出生在地球上隨機的一點，一年一行地走完一生。岔路口選的答案會改變你的人生。",
+     "line": "連出生地都靠運氣的人生"
+    },
+    "id": {
+     "title": "Hanya Satu Kehidupan",
+     "subtitle": "Jalani satu hidup dengan peluang lahir nyata",
+     "hook": "Lahir di satu titik acak di Bumi dan jalani hidup satu baris per tahun. Jawaban yang kamu pilih di tiap persimpangan mengubah hidupmu.",
+     "line": "Bahkan tempat lahir pun diundi"
+    },
+    "th": {
+     "title": "ชีวิตเดียวเท่านั้น",
+     "subtitle": "ใช้ชีวิตหนึ่งชาติตามโอกาสเกิดจริง",
+     "hook": "เกิดที่จุดสุ่มบนโลกแล้วใช้ชีวิตปีละหนึ่งบรรทัด คำตอบที่เลือกตรงทางแยกเปลี่ยนชีวิตของคุณ",
+     "line": "แม้แต่ที่เกิดก็ต้องลุ้นดวง"
+    },
+    "vi": {
+     "title": "Chỉ Một Lần Sống",
+     "subtitle": "Sống một đời theo xác suất sinh thật",
+     "hook": "Sinh ra ở một điểm ngẫu nhiên trên Trái Đất và sống mỗi năm một dòng. Đáp án bạn chọn ở mỗi ngã rẽ sẽ đổi đời bạn.",
+     "line": "Đến nơi sinh ra cũng nhờ vận may"
+    },
+    "tr": {
+     "title": "Tek Bir Hayat",
+     "subtitle": "Gerçek doğum olasılıklarına dayalı hayat simülasyonu",
+     "hook": "Dünyada rastgele bir noktada doğ; hayatının her yılı bir satıra sığsın. Yol ayrımlarında seçtiğin cevap hayatını değiştirir.",
+     "line": "Doğacağın yer bile şansa kalmış"
+    }
    },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/chichisurvivor.png",
-   "shot": "shots/chichisurvivor.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/chichisurvivor.webp"
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.onelife",
+    "web": "https://dumbgamelab.com/play/one-life/",
+    "ios": "https://apps.apple.com/app/id6825928024"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/onelife.png",
+   "shot": "shots/onelife.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/onelife.webp"
+  },
+  {
+   "slug": "brainrotheist",
+   "repo": "Brainrotheist",
+   "title": "치치의 브레인롯 털이",
+   "subtitle": "생물 모아 남의 기지 터는 게임",
+   "hook": "이상한 생물을 사 모아 돈을 벌고, 경비 몰래 남의 기지에서 훔쳐 오는 방치형 게임",
+   "line": "이상한 생물 모아 남의 기지 털기",
+   "genre": "others",
+   "status": "released",
+   "icon": "icons/brainrotheist.png",
+   "accent": "#d6453a",
+   "i18n": {
+    "en": {
+     "title": "Brainrot Heist: Chichi",
+     "subtitle": "Collect, steal, idle tycoon",
+     "hook": "Collect weird creatures, earn cash, and sneak into other bases to steal theirs.",
+     "line": "Collect weird creatures, raid bases"
+    },
+    "tr": {
+     "title": "Chichi'nin Brainrot Soygunu",
+     "subtitle": "Yaratık topla, başkasının üssünü soy",
+     "hook": "Garip yaratıklar satın alıp para kazan, nöbetçilere yakalanmadan başkalarının üssünden çal. Bir idle oyunu.",
+     "line": "Yaratık topla, rakibin üssünü soy"
+    }
+   },
+   "links": {
+    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.brainrotheist"
+   },
+   "iconUrl": "https://qqq1212341.github.io/games/icons/brainrotheist.png",
+   "shot": "shots/brainrotheist.webp",
+   "shotUrl": "https://qqq1212341.github.io/games/shots/brainrotheist.webp",
+   "_note": "2026-11-12 Play 리스팅 200 실측으로 추가(크로스 프로모 목록 갱신 회차). en 문구는 docs/store/listing.json 그대로"
   },
   {
    "slug": "chichibackpack",
@@ -1460,196 +1650,6 @@
    "shot": "shots/chichibackpack.webp",
    "shotUrl": "https://qqq1212341.github.io/games/shots/chichibackpack.webp",
    "_beta": "출시 전 베타(core/docs/closed-beta/README.md) — links.beta = 테스터 풀 구글 그룹, betaIos = TestFlight 공개 링크. 스토어에 나가면 status 를 released 로, links 를 play/ios 로 바꾼다"
-  },
-  {
-   "slug": "fishing-aquarium",
-   "repo": "FishingAquarium",
-   "title": "낚시게임: 물고기 키우기",
-   "subtitle": "3마리 합치면 심해어로 진화",
-   "hook": "부두에서 줄을 내려 물고기를 낚고, 어항에서 키워요. 같은 물고기 3마리를 합치면 더 이상한 심해어가 돼요.",
-   "line": "어둠 속 눈 빛나는 물고기를 낚아요",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/fishing-aquarium.png",
-   "accent": "#1fa8e0",
-   "i18n": {
-    "en": {
-     "title": "Fishing Game: Aquarium",
-     "subtitle": "Merge 3 fish into a deep-sea fish",
-     "hook": "Drop your line from the pier to catch fish, then raise them in your aquarium. Merge 3 of the same fish and they turn into an even stranger deep-sea creature.",
-     "line": "Hook glowing-eyed fish in the dark"
-    },
-    "ja": {
-     "title": "水族館ゲーム：釣って育てる",
-     "subtitle": "3匹合体で深海魚に進化",
-     "hook": "桟橋から釣り糸を垂らして魚を釣り、水槽で育てます。同じ魚を3匹合体させると、さらに奇妙な深海魚になります。",
-     "line": "暗闇で目が光る魚を釣り上げよう"
-    },
-    "zh-Hans": {
-     "title": "钓鱼游戏：养鱼水族箱",
-     "subtitle": "合并3条鱼进化成深海鱼",
-     "hook": "在码头抛竿钓鱼，再放进水族箱里养。把3条相同的鱼合并，就会变成更古怪的深海鱼。",
-     "line": "钓起黑暗中眼睛发光的鱼"
-    },
-    "zh-Hant": {
-     "title": "釣魚遊戲：養魚水族箱",
-     "subtitle": "合併3條魚進化成深海魚",
-     "hook": "在碼頭拋竿釣魚，再放進魚缸裡養。把3條相同的魚合併，就會變成更奇特的深海魚。",
-     "line": "釣起黑暗中眼睛發光的魚"
-    },
-    "id": {
-     "title": "Mancing Ikan: Akuarium",
-     "subtitle": "Gabungkan 3 ikan jadi ikan laut dalam",
-     "hook": "Turunkan kail dari dermaga untuk memancing ikan, lalu pelihara di akuarium. Gabungkan 3 ikan yang sama untuk menciptakan ikan laut dalam yang lebih aneh.",
-     "line": "Pancing ikan yang matanya menyala di kegelapan"
-    },
-    "th": {
-     "title": "เกมตกปลา: เลี้ยงปลาตู้",
-     "subtitle": "รวม 3 ตัวเป็นปลาทะเลลึก",
-     "hook": "หย่อนเบ็ดตกปลาที่ท่าเรือ แล้วเลี้ยงไว้ในตู้ปลา รวมปลาชนิดเดียวกัน 3 ตัวจะกลายเป็นปลาทะเลลึกสุดแปลก",
-     "line": "ตกปลาตาเรืองแสงในความมืด"
-    },
-    "vi": {
-     "title": "Game Câu Cá: Nuôi Cá",
-     "subtitle": "Ghép 3 thành cá biển sâu",
-     "hook": "Thả dây câu từ bến tàu để câu cá, rồi nuôi trong bể cá. Ghép 3 con cá giống nhau sẽ thành loài cá biển sâu kỳ lạ hơn.",
-     "line": "Câu những con cá có mắt phát sáng trong bóng tối"
-    },
-    "tr": {
-     "title": "Akvaryum Oyunu: Balık Tut",
-     "subtitle": "3 balık birleşince derin deniz balığı olur",
-     "hook": "İskeleden oltanı sarkıtıp balık tut, sonra akvaryumunda büyüt. Aynı 3 balığı birleştirirsen daha tuhaf bir derin deniz balığına dönüşür.",
-     "line": "Karanlıkta gözleri parlayan balıkları yakala"
-    }
-   },
-   "links": {
-    "ios": "https://apps.apple.com/app/id6844895369",
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.fishingaquarium"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/fishing-aquarium.png",
-   "shot": "shots/fishing-aquarium.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/fishing-aquarium.webp"
-  },
-  {
-   "slug": "mahjong",
-   "repo": "Mahjong16",
-   "title": "마작 대만 16장 - 할머니네 오프라인",
-   "subtitle": "할머니·외삼촌·사촌 언니와 한 판",
-   "hook": "마작 한 판 어때요? 할머니·외삼촌·사촌 언니와 치는 대만 16장, 인터넷 없이 혼자서.",
-   "line": "할머니 집 거실에서 대만 마작 한 판",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/mahjong.png",
-   "accent": "#2e8b57",
-   "i18n": {
-    "en": {
-     "title": "Mahjong Taiwan 16 Tile Offline",
-     "subtitle": "Mahjong with Grandma & Family",
-     "hook": "Mahjong with Grandma, Uncle & Cousin. 16-tile Taiwan rules, solo and offline."
-    },
-    "ja": {
-     "title": "麻雀 台湾16枚 - おばあちゃん家オフライン",
-     "subtitle": "おばあちゃん一家と囲む麻雀卓",
-     "hook": "麻雀を一局いかがですか？おばあちゃん・おじさん・いとこのお姉ちゃんと打つ台湾16枚、ネットなしでひとりでも。"
-    },
-    "zh-Hant": {
-     "title": "麻將 單機 台灣16張－阿嬤家",
-     "subtitle": "Mahjong 免網路 大字 三缺一",
-     "hook": "麻將來一局嗎？和阿嬤、舅舅、表姊打台灣16張，不用網路，自己也能開打。"
-    },
-    "zh-Hans": {
-     "title": "麻将单机版 台湾16张 阿嬷家",
-     "subtitle": "和奶奶、舅舅、堂姐来一局",
-     "hook": "麻将，来一局如何？和奶奶、舅舅、表姐一起打台湾16张，无需联网独自畅玩。"
-    },
-    "id": {
-     "title": "Mahjong Taiwan 16 Ubin Offline",
-     "subtitle": "Satu ronde bareng nenek, paman, dan kakak sepupu",
-     "hook": "Mahjong yuk? 16 ubin Taiwan bareng Nenek, Paman & Sepupu, solo offline."
-    },
-    "th": {
-     "title": "Mahjong ไต้หวัน 16 ใบ ออฟไลน์",
-     "subtitle": "เล่นสักตากับคุณยาย คุณน้า และลูกพี่ลูกน้อง",
-     "hook": "Mahjong ไต้หวัน 16 ใบ สักตาไหม เล่นคนเดียวออฟไลน์กับคุณยาย น้า และพี่สาว"
-    },
-    "vi": {
-     "title": "Mạt Chược Đài Loan 16 Quân",
-     "subtitle": "Làm một ván cùng bà, cậu và chị họ",
-     "hook": "Mạt chược nhé? Đài Loan 16 quân cùng bà, cậu, chị họ, một mình offline."
-    },
-    "tr": {
-     "title": "Mahjong Tayvan 16 Taş Offline",
-     "subtitle": "Büyükanne, dayı ve kuzenle bir el oyna",
-     "hook": "Mahjong'a ne dersin? Anneanne, dayı, kuzenle Tayvan 16 taş, internetsiz."
-    }
-   },
-   "links": {
-    "ios": "https://apps.apple.com/app/id6845763732",
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.mahjong16"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/mahjong.png",
-   "_note": "2026-12-14 iOS lookup 실측(Play 는 아직 404)으로 추가(크로스 프로모 목록 갱신 회차). 문구는 Play·iOS listing 그대로"
-  },
-  {
-   "slug": "dragondig",
-   "repo": "DragonDig",
-   "title": "용뼈 박물관: 화석 발굴 타이쿤",
-   "subtitle": "흙을 파고 용을 세우는 힐링 게임",
-   "hook": "용의 뼈를 캐서 텅 빈 박물관에 세워요. 도구를 벼려 더 깊이 파는 힐링 발굴 타이쿤.",
-   "line": "흙을 파서 용뼈를 세우는 박물관",
-   "genre": "others",
-   "status": "released",
-   "icon": "icons/dragondig.png",
-   "accent": "#b9772f",
-   "i18n": {
-    "en": {
-     "title": "Dragon Bone Dig: Fossil Tycoon",
-     "subtitle": "Dig Fossils, Rebuild Dragons",
-     "hook": "Dig up dragon bones, fill an empty museum, upgrade tools. A cozy tycoon game!"
-    },
-    "ja": {
-     "title": "竜の骨博物館：化石発掘・経営ゲーム",
-     "subtitle": "土を掘って竜を展示する癒し系ゲーム",
-     "hook": "竜の骨を掘り、からっぽの博物館に展示しよう。道具を鍛えてより深く掘り進める、癒し系発掘経営ゲーム。"
-    },
-    "zh-Hant": {
-     "title": "龍骨博物館：化石挖掘大亨",
-     "subtitle": "挖土組出巨龍的療癒系小遊戲",
-     "hook": "挖出龍骨，讓巨龍在空蕩的博物館裡重新站起來。升級工具越挖越深的療癒系考古大亨！"
-    },
-    "zh-Hans": {
-     "title": "龙骨博物馆：化石挖掘模拟经营",
-     "subtitle": "挖土拼龙骨的休闲治愈游戏",
-     "hook": "挖掘龙骨，在空荡荡的博物馆里逐一拼装展出。升级工具，向更深处探索的治愈系挖掘经营游戏。"
-    },
-    "id": {
-     "title": "Dragon Bone Dig: Tycoon Fosil",
-     "subtitle": "Game Santai Gali & Rakit Naga",
-     "hook": "Gali tulang naga, isi museum kosong. Tycoon santai: asah alat, gali lebih dalam."
-    },
-    "th": {
-     "title": "พิพิธภัณฑ์กระดูกมังกร: ไทคูน",
-     "subtitle": "ขุดดินจัดแสดงมังกร เกมสายชิล",
-     "hook": "ขุดกระดูกมังกรมาจัดแสดงในพิพิธภัณฑ์ว่างๆ อัปเครื่องมือ ขุดลึกขึ้น เกมไทคูนสายชิล"
-    },
-    "vi": {
-     "title": "Dragon Bone Dig: Hóa thạch",
-     "subtitle": "Đào xương ráp rồng, thư giãn",
-     "hook": "Đào hóa thạch rồng, dựng trong bảo tàng trống. Rèn đồ nghề, đào sâu, thư giãn."
-    },
-    "tr": {
-     "title": "Ejderha Kemiği Kazısı: Fosil Tycoon",
-     "subtitle": "Toprağı kazıp ejderha iskeletlerini birleştirdiğin rahatlatıcı oyun",
-     "hook": "Ejderha kemiklerini çıkarıp bomboş müzeni doldur. Aletlerini geliştirip daha derine ineceğin huzurlu bir kazı oyunu."
-    }
-   },
-   "links": {
-    "play": "https://play.google.com/store/apps/details?id=com.dumbgamelab.dragondig"
-   },
-   "iconUrl": "https://qqq1212341.github.io/games/icons/dragondig.png",
-   "shot": "shots/dragondig.webp",
-   "shotUrl": "https://qqq1212341.github.io/games/shots/dragondig.webp",
-   "_note": "2026-12-31 Play 리스팅 200 실측으로 추가(크로스 프로모 목록 갱신 회차 · iOS 는 아직 라이브 아님). 문구는 Play·iOS listing 그대로, tr 만 Gemini 초안"
   }
  ],
  "_xpromoNote": "★ 크로스 프로모 귀속·하우스 광고·카메오·이웃 가게 코드(엔진 core/xpromo). brand.applePt = App Store 캠페인 링크 제공자 토큰. games[].code = 이웃 가게 코드 앞 2글자(가게마다 유일). games[].shot = 하우스 광고 실플레이 그림(번들) · shotUrl = 원격. cameoName/cameoRole = 다른 게임 정산에 들르는 그 게임 주민.",
